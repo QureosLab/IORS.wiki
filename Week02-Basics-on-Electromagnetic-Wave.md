@@ -1,7 +1,9 @@
 # What is Light?  
 
 * Electromagnetic radiation  
-  - Electromagnetic radiation is a form of transmitted energy. Electromagnetic radiation is so-named because it has electric and magnetic fields that simultaneously oscillate in planes mutually perpendicular to each other and to the direction of propagation through space. Electromagnetic radiation exhibits the dual nature: it has wave properties and particulate properties.   
+  - Electromagnetic radiation is a form of transmitted energy  
+  - Electromagnetic radiation is so-named because it has electric and magnetic fields that simultaneously oscillate in planes mutually perpendicular to each other and to the direction of propagation through space.   
+  - Electromagnetic radiation exhibits the dual nature: it has wave properties and particulate properties.   
 
   [[https://user-images.githubusercontent.com/108613686/178210156-4b29948a-9cfe-4787-868b-c7f16f262a4b.png |width=500px]]  
 
