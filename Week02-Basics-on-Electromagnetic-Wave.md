@@ -32,6 +32,7 @@
 
   [[https://mynasadata.larc.nasa.gov/sites/default/files/inline-images/Electromagnetic_Spectrum_Diagram%20flipped_FINAL.png |width=700px]]  
 
+  [[https://cdn.britannica.com/75/95275-050-5FC96002/Radio-waves-rays-light-gamma-ultraviolet-electromagnetic.jpg |width=700px]]  
 
 $`  `$ 
 $`a^2 + b^2 = c^2`$
