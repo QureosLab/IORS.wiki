@@ -91,7 +91,9 @@
   - $`B(T) = \int_{0}^{\infty} B_{\lambda}(T) d\lambda  `$  
 
 
-* Physical quantity table  
+# Physical quantity table  
+
+ * Physcial variables, symbols, units, and dimensions  
 
   [[https://user-images.githubusercontent.com/108613686/178270714-46060c70-2201-4a55-ba1c-8fa1217779fd.png |width=600px]]  
   [(image source: tutorstate.livejournal.com)](https://tutorstate.livejournal.com/1203909.html)  
