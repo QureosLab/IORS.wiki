@@ -18,7 +18,8 @@
   - $` c = \lambda \cdot \tilde{\nu}   `$  
 
 * Units of the variables  
-  - Wavelength : LENGTH ($`\AA, nm, \mu meter `$ )
+  - Wavelength : LENGTH ($`\AA, nm, \mu m `$ )  
+       1 $`\AA = 1 \times 10^{-10} `$  
 
 
 $`  `$ 
