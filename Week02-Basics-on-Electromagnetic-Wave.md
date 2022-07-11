@@ -51,26 +51,11 @@
 
 # What determines the wavelength of light  
 
-* Planck's blackbody curve   
+* Planck's law  
 
    [[https://user-images.githubusercontent.com/108613686/178263322-d1f02e1e-3cf8-4f24-b385-1be92331d90d.png |width=700px ]]  
 
-<html>
-<body>
-<!--StartFragment--><div class="wDYxhc" data-attrid="kc:/education/formula:formula image answer" data-md="453" lang="en-KR" data-hveid="CAoQAA" data-ved="2ahUKEwjwubGU6vD4AhUZM94KHYpgA14Q97QDegQIChAA" style="clear: both; color: rgb(32, 33, 36); font-family: arial, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><div class="Vr9wt" style="margin: 16px;"><div><div><div><div class="cYCCqc PZPZlf" data-attrid="formula-image"><img class="XqHOTb IGEbUc" alt="B(\nu, T)= \frac {2h\nu^3}{c^2} \frac {1}{\frac {hv}{e k_B T}-1}" src="https://www.gstatic.com/education/formulas2/443397389/en/planck_s_law.svg" role="img" style="display: block; max-width: 100%; padding-bottom: 16px; padding-top: 8px; margin: 0px auto;"></div></div>
-
-  | = | spectral radiance of a body
--- | -- | --
-  | = | frequency
-  | = | absolute temperature
-  | = | Boltzmann constant
-  | = | Planck constant
-  | = | speed of light in the medium
-
-</div></div><div></div><div></div></div></div><div class="wDYxhc NFQFxe viOShc LKPcQc" data-md="471" lang="en-KR" style="clear: both; color: rgb(32, 33, 36); font-family: arial, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><div><div class="V3FYCf"><div class="wDYxhc" data-md="61" lang="en-KR" style="clear: none;"><br class="Apple-interchange-newline"><!--EndFragment-->
-</body>
-</html>
-
+  [[https://user-images.githubusercontent.com/108613686/178264155-43ec9428-f70c-47b7-afbc-373ac874b6eb.png |width = 100px]]  
 
 * Widely used classfication of spectrum  
 
@@ -84,12 +69,3 @@ $`a^2 + b^2 = c^2`$
 ```math
 e^{i\pi} + 1 = 0
 ```
-
-B(\nu, T)= \frac {2h\nu^3}{c^2} \frac {1}{\frac {hv}{e k_B T}-1}
-B	=	[spectral radiance of a body](https://www.google.com/search?newwindow=1&hl=en&cs=0&sxsrf=ALiCzsZCy2yQsIhPEsXRFGsaFv8AGe3jeA:1657542275818&q=Radiance&stick=H4sIAAAAAAAAAOPgE-LUz9U3MEwyji9RAjONcpONkrW0spOt9FNTSpMTSzLz8_TT8otyS3MSraC0QmZuYnqqQmJecXlq0SNGE26Blz_uCUtpT1pz8hqjKhdXcEZ-uWteSWZJpZA4FxuUxSvFzYWwgWcRK0dQYkpmYl5yKgDMCnjwhgAAAA&sa=X&ved=2ahUKEwjwubGU6vD4AhUZM94KHYpgA14Q24YFegQIChAC)
-\nu	=	frequency
-T	=	[absolute temperature](https://www.google.com/search?newwindow=1&hl=en&cs=0&sxsrf=ALiCzsZCy2yQsIhPEsXRFGsaFv8AGe3jeA:1657542275818&q=Thermodynamic+temperature&stick=H4sIAAAAAAAAAOPgE-LUz9U3MEwyji9R4gAxkzJMLbS0spOt9FNTSpMTSzLz8_TT8otyS3MSraC0QmZuYnqqQmJecXlq0SNGY26Blz_uCUtpTVpz8hqjChdXcEZ-uWteSWZJpZAYFxuUxSPFxQW3gGcRq2RIRmpRbn5KZV5ibmayQklqbkFqUWJJaVEqAK5IKaWVAAAA&sa=X&ved=2ahUKEwjwubGU6vD4AhUZM94KHYpgA14Q24YFegQIChAD)
-k_B	=	[Boltzmann constant](https://www.google.com/search?newwindow=1&hl=en&cs=0&sxsrf=ALiCzsZCy2yQsIhPEsXRFGsaFv8AGe3jeA:1657542275818&q=Boltzmann+constant&stick=H4sIAAAAAAAAAOPgE-LUz9U3MEwyji9R4gAx0wwri7W0spOt9FNTSpMTSzLz8_TT8otyS3MSraC0QmZuYnqqQmJecXlq0SNGY26Blz_uCUtpTVpz8hqjChdXcEZ-uWteSWZJpZAYFxuUxSPFxQW3gGcRq5BTfk5JVW5iXp5Ccn5ecUliXgkAhAVFhY4AAAA&sa=X&ved=2ahUKEwjwubGU6vD4AhUZM94KHYpgA14Q24YFegQIChAE)
-h	=	[Planck constant](https://www.google.com/search?newwindow=1&hl=en&cs=0&sxsrf=ALiCzsZCy2yQsIhPEsXRFGsaFv8AGe3jeA:1657542275818&q=Planck+constant&stick=H4sIAAAAAAAAAOPgE-LUz9U3MEwyji9R4gAxLXOSkrS0spOt9FNTSpMTSzLz8_TT8otyS3MSraC0QmZuYnqqQmJecXlq0SNGY26Blz_uCUtpTVpz8hqjChdXcEZ-uWteSWZJpZAYFxuUxSPFxQW3gGcRK39ATmJecrZCcn5ecUliXgkAe7brNYsAAAA&sa=X&ved=2ahUKEwjwubGU6vD4AhUZM94KHYpgA14Q24YFegQIChAF)
-c	=	[speed of light in the medium](https://www.google.com/search?newwindow=1&hl=en&cs=0&sxsrf=ALiCzsZCy2yQsIhPEsXRFGsaFv8AGe3jeA:1657542275818&q=Speed+of+light&stick=H4sIAAAAAAAAAOPgE-LUz9U3MEwyji9R4gAxzY3zLLS0spOt9FNTSpMTSzLz8_TT8otyS3MSraC0QmZuYnqqQmJecXlq0SNGY26Blz_uCUtpTVpz8hqjChdXcEZ-uWteSWZJpZAYFxuUxSPFxQW3gGcRK19wQWpqikJ-mkJOZnpGCQBUi9M8igAAAA&sa=X&ved=2ahUKEwjwubGU6vD4AhUZM94KHYpgA14Q24YFegQIChAG)
-
