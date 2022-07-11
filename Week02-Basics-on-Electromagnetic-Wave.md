@@ -8,7 +8,7 @@
   [[https://user-images.githubusercontent.com/108613686/178210156-4b29948a-9cfe-4787-868b-c7f16f262a4b.png |width=500px]]  
 
 
-# Wave nature of radiation  
+# Nature of radiation  
 
 * Wave nature of radiation  
   - Radiation can be thought of as a traveling wave characterized by the wavelength (or frequency, or wavenumber) and speed.  
@@ -30,10 +30,10 @@
   - Wavenumber : LENGTH$`^{-1}`$  
     - $`cm^{-1}`$  
 
-* Particulate nature of radiation  
-
- - The energy of a photon is 
- - $`E_{photon} = h \tilde{\nu}  = h c /\lambda = hc\nu  `$   
+* Particulate nature of radiation   
+  
+  - The energy of a photon is 
+  - $`E_{photon} = h \tilde{\nu}  = h c /\lambda = hc\nu  `$   
     where $`h`$ is Plank’s constant ($`h = 6.6256 \times 10^{-34} J\cdot s `$)  
 
 # Spectrum  
