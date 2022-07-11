@@ -10,7 +10,7 @@
 
 * Wave nature of radiation  
   - Radiation can be thought of as a traveling wave characterized by the wavelength (or frequency, or wavenumber) and speed.  
-  - Speed of light, $c = 2.9979 \times 10^8 m/s $  
+  - Speed of light, $'c = 2.9979 \times 10^8 m/s'$  
 
 $`a^2 + b^2 = c^2`$
 
