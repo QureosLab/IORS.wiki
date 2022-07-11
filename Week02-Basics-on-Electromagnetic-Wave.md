@@ -18,7 +18,7 @@
   - $` c = \lambda \cdot \tilde{\nu}   `$  
 
 * Units of the variables  
-  - Wavelength : LENGTH  ( $` \AA `$ )
+  - Wavelength : LENGTH ($`\AA, nm, \mu meter `$ )
 
 
 $`  `$ 
