@@ -55,7 +55,7 @@
 
    [[https://user-images.githubusercontent.com/108613686/178263322-d1f02e1e-3cf8-4f24-b385-1be92331d90d.png |width=700px ]]  
 
-  [[https://user-images.githubusercontent.com/108613686/178264155-43ec9428-f70c-47b7-afbc-373ac874b6eb.png |width = 100px]]  
+  [[https://user-images.githubusercontent.com/108613686/178264155-43ec9428-f70c-47b7-afbc-373ac874b6eb.png |width = 400px]]  
 
 * Widely used classfication of spectrum  
 
