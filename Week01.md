@@ -27,7 +27,7 @@ What is this thing that is used in each figure in common?
   = Light (no ultrasound, no seismic wave)  
  
 
-#3 Why Remote Sensing?  
+## Why Remote Sensing?  
 * Broad area  
 * No need to visit  
 * Non-destructive  
