@@ -20,9 +20,10 @@
 
 * Land Cover Classification   
    [[https://user-images.githubusercontent.com/108613686/178192566-8af4f9a5-af14-4270-85b5-965e494acea6.png |width=700px]]  
-    [Liao et al., 2013](https://ieeexplore.ieee.org/abstract/document/6227348?casa_token=znjH6OEQMKkAAAAA:dtUUZ_gmzEh-3SYBOmGzYGAn3k6EJjpMFZWm5eIxNnMR6AdyR0vyir049DLus9uCDUW7EHiVfV4)  
+    [(Liao et al., 2013)](https://ieeexplore.ieee.org/abstract/document/6227348?casa_token=znjH6OEQMKkAAAAA:dtUUZ_gmzEh-3SYBOmGzYGAn3k6EJjpMFZWm5eIxNnMR6AdyR0vyir049DLus9uCDUW7EHiVfV4)  
 
-  [[https://user-images.githubusercontent.com/108613686/178192099-6f5c7cbb-d0aa-4406-b2ad-29ec3b398d94.PNG |width=700px]]
+  [[https://user-images.githubusercontent.com/108613686/178192099-6f5c7cbb-d0aa-4406-b2ad-29ec3b398d94.PNG |width=700px]]  
+[(Kim et al., 2010)](https://ieeexplore.ieee.org/abstract/document/5599864/?casa_token=5P-uC7Q4bCgAAAAA:CEIOZCtqXVJQoMNhG9JawGdkbHoyVIgKDjzj_6Xcm62Yqe1Dn-OGqNGgS-NozeJPOLGb91yos1Y)  
 
 ## Question 1  
 
