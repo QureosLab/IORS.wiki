@@ -41,12 +41,16 @@
 * Definition (Collins English Dictionary) : The spectrum is the range of different colours which is produced when light passes through a glass prism or through a drop of water.  
   - (Plural) spectra  
 
+* EM wave spectrum #1  
 
   [[https://mynasadata.larc.nasa.gov/sites/default/files/inline-images/Electromagnetic_Spectrum_Diagram%20flipped_FINAL.png |width=700px]]  
 
+* EM wave spectrum #2  
+
   [[https://cdn.britannica.com/75/95275-050-5FC96002/Radio-waves-rays-light-gamma-ultraviolet-electromagnetic.jpg |width=700px]]  
 
-
+* EM wave spectrum #3  
+  
   [[https://user-images.githubusercontent.com/108613686/178252987-2e4427e4-50d4-4f33-a38f-b6d067273357.png |width=700px ]]  
 
 # What determines the wavelength of light  
