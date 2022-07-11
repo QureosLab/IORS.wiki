@@ -19,7 +19,7 @@
 
 * Units of the variables  
   - Wavelength : LENGTH ($`\AA, nm, \mu m `$ )  
-  -- 1 $`\AA`$ (angstrom) $`= 1 \times 10^{-10} m`$  
+    - 1 $`\AA`$ (angstrom) $`= 1 \times 10^{-10} m`$  
   ** 1 $`nm`$ (nanometer) $`= 1 \times 10^{-9} m`$  
   ++ 1 $`\mu m`$ (micrometer) $`= 1 \times 10^{-6} m`$  
   --- 1 $`mm`$ (millimeter) $`= 1 \times 10^{-3} m`$  
