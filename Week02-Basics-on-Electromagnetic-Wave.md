@@ -17,6 +17,8 @@
   - $` \nu = \tilde{\nu} / c = 1/ \lambda  `$  
   - $` c = \lambda \cdot \tilde{\nu}   `$  
 
+* Units of the variables  
+  - Wavelength : LENGTH  ( $` \AA `$ )
 
 
 $`  `$ 
