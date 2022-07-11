@@ -32,3 +32,8 @@ What is this thing that is used in each figure in common?
 * No need to visit  
 * Non-destructive  
 * Beyond what human eye can see  
+
+## Platforms for Remote Sensing  
+
+[[https://user-images.githubusercontent.com/108613686/178173702-a5076be9-0c77-4d25-8006-e54edd3b69f4.png |width=700px]]  
+
