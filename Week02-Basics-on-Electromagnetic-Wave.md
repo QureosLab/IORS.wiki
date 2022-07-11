@@ -55,7 +55,16 @@
 
    [[https://user-images.githubusercontent.com/108613686/178263322-d1f02e1e-3cf8-4f24-b385-1be92331d90d.png |width=700px ]]  
 
-  [[https://user-images.githubusercontent.com/108613686/178264155-43ec9428-f70c-47b7-afbc-373ac874b6eb.png |width = 400px]]  
+  [[https://user-images.githubusercontent.com/108613686/178264155-43ec9428-f70c-47b7-afbc-373ac874b6eb.png |width = 200px]]  
+
+  - $`B`$ : spectral radiance of a body  
+  - $`\nu`$ : frequency  
+  - $`T`$ : absolute temperature  
+  - $`k_B`$ : Boltzmann constant  
+  - $`h`$ : Planck constant  
+  - $`c`$ : speed of light in the medium  
+
+
 
 * Widely used classfication of spectrum  
 
