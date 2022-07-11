@@ -38,7 +38,10 @@
   - STAR/NESDIS  
   [[https://304ljw4amcep3ali496xph6b-wpengine.netdna-ssl.com/wp-content/uploads/2019/05/NOAA-National-Center-for-Weather-and-Climate-Prediction-Exterior-Entrance-1900-1600x1069.jpg |width=700px]]  
 
-  [START Organization](https://www.star.nesdis.noaa.gov/star/star_orgchart.php |width=700px)  
+  [STAR Organization](https://www.star.nesdis.noaa.gov/star/star_orgchart.php)  
+
+* University of Maryland, College Park, MD  
+ 
 
 
 
