@@ -19,7 +19,7 @@
 [Kim, W., & Crawford, M. M. (2010). Adaptive classification for hyperspectral image data using manifold regularization kernel machines. IEEE Transactions on Geoscience and Remote Sensing, 48(11), 4110-4121.](https://ieeexplore.ieee.org/abstract/document/5599864/?casa_token=5P-uC7Q4bCgAAAAA:CEIOZCtqXVJQoMNhG9JawGdkbHoyVIgKDjzj_6Xcm62Yqe1Dn-OGqNGgS-NozeJPOLGb91yos1Y)  
 
 * Land Cover Classification   
-  [[https://www.researchgate.net/profile/Aleksandra-Pizurica/publication/236859654/figure/fig5/AS:299336274595840@1448378737262/Classification-maps-for-Okavango-Delta-Botswana-with-n-k-40-Case-2-a-RGB.png |width=700px]]  
+   [[https://user-images.githubusercontent.com/108613686/178192566-8af4f9a5-af14-4270-85b5-965e494acea6.png |width=700px]]
      (Liao et al., 2013)  
 
   [[https://user-images.githubusercontent.com/108613686/178192099-6f5c7cbb-d0aa-4406-b2ad-29ec3b398d94.PNG |width=700px]]
