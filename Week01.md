@@ -37,3 +37,8 @@ What is this thing that is used in each figure in common?
 
 [[https://user-images.githubusercontent.com/108613686/178173702-a5076be9-0c77-4d25-8006-e54edd3b69f4.png |width=700px]]  
 
+* [Space] Satellites, space stations (e.g. ISS)  
+* [Air] Aircrafts, drones, heli-kites, sondes, etc..
+* [Land] Towers, trucks, etc..
+* [Underwater] Underwater vehicles, underwater robots, etc..  
+
