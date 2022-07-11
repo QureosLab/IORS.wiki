@@ -90,6 +90,12 @@
 
   - $`B(T) = \int_{0}^{\infty} B_{\lambda}(T) d\lambda  `$  
 
+
+* Physical quantity table  
+
+  [[https://user-images.githubusercontent.com/108613686/178270714-46060c70-2201-4a55-ba1c-8fa1217779fd.png |width=600px]]  
+  [(image source: tutorstate.livejournal.com)](https://tutorstate.livejournal.com/1203909.html)  
+
 * Widely used classfication of spectrum  
 
   [[https://user-images.githubusercontent.com/108613686/178260869-87c3db25-2562-43ba-a898-140b36ef40ac.png |width=700px ]]  
