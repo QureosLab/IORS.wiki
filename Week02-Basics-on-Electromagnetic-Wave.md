@@ -26,6 +26,7 @@
   - Frequency : TIME$`^{-1}`$  
     Hz or Herz = 1/second  
   - Wavenumber : LENGTH$`^{-1}`$  
+    $`cm^{-1}`$  
 
 
 $`  `$ 
