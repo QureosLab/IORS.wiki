@@ -48,7 +48,8 @@
 
 
 * KORUS-OC, 2016   
-   [[https://drive.google.com/file/d/1h4leYC85Xp7x-z7vuP-FOfH7T4MNNB33/view?usp=sharing | width=700px]]
+   [[https://user-images.githubusercontent.com/108613686/178199094-6bb4d6af-4ba6-4933-b9d5-ae9c0e0e66bd.jpg |width=700px]]  
+
 
 
 ## Question 1  
