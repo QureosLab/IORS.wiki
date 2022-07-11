@@ -1,4 +1,4 @@
-## Lecturer
+## Lecturer Introduction
 
 * Wonkook Kim  
 * Education  
@@ -12,9 +12,8 @@
 
 
 
-## What is Remote Sensing? 
+## Question 1  
 
-### [Question #1]  
 What is this thing that is used in each figure in common?
 
    [[https://user-images.githubusercontent.com/108613686/178170038-3ec03c6f-adc0-49cc-a64b-060006debe4b.png  |width=700px]]
