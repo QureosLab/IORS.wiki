@@ -34,17 +34,21 @@
   -- Machine Learning  
   -- Land Cover Classification  
 
+* University of Maryland, College Park, MD  
+   [[http://res.cloudinary.com/simpleview/image/upload/v1556568108/clients/princegeorgesmd/PGCVB0917_UMD_Aerial_2__4412b5cb-6ac9-417c-8a67-dee5e9c963ab.jpg |width=700px]]  
+  
+
+
 * Post-Doc Career at NOAA (National Oceanic and Atmospheric Administration)  
   - STAR/NESDIS  
   [[https://304ljw4amcep3ali496xph6b-wpengine.netdna-ssl.com/wp-content/uploads/2019/05/NOAA-National-Center-for-Weather-and-Climate-Prediction-Exterior-Entrance-1900-1600x1069.jpg |width=700px]]  
 
   [STAR Organization](https://www.star.nesdis.noaa.gov/star/star_orgchart.php)  
 
-* University of Maryland, College Park, MD  
- 
 
 
-
+* KORUS-OC, 2016   
+   [[https://drive.google.com/file/d/1h4leYC85Xp7x-z7vuP-FOfH7T4MNNB33/view?usp=sharing | width=700px]]
 
 
 ## Question 1  
