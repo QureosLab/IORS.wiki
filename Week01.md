@@ -12,8 +12,9 @@
 
   [[https://images.mapsofworld.com/answers/2018/10/map-okavango-delta.jpg |width=700px]]  
   
--- Thesis  
-  [[https://www.proquest.com/docview/905618756?pq-origsite=gscholar&fromopenview=true]]  
+* Thesis  
+   [Manifold learning for robust classification of hyperspectral data, 2011](https://www.proquest.com/docview/905618756?pq-origsite=gscholar&fromopenview=true)  
+
 
   
 * Related papers  
