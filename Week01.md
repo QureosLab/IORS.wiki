@@ -11,9 +11,8 @@
   [[https://bluechillisa.com/wp-content/uploads/2020/11/XSL-191216-Okavango-conservation-credit-iStock-evenfh.jpg |width=700px]]
 
   [[https://images.mapsofworld.com/answers/2018/10/map-okavango-delta.jpg |width=700px]]  
-
-  [[https://media.istockphoto.com/photos/aerial-view-of-elephants-okavango-delta-botswana-africa-picture-id1157428187?k=20&m=1157428187&s=612x612&w=0&h=GaPJm3whp1Alsc9mkWWmVaHY9-9R8O5vsgcF4jy19Io= |width=700px]]
-
+  
+ [[https://media.istockphoto.com/photos/aerial-view-of-elephants-okavango-delta-botswana-africa-picture-id1157428800?k=20&m=1157428800&s=612x612&w=0&h=UXSX6rxapD8gAHL1BLHOM6rvFs6solrZE_sgi5akzeU=]]
 
 ## Question 1  
 
