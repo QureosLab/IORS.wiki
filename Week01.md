@@ -10,3 +10,7 @@ What is this thing that is used in each figure in common?
 
    [[https://user-images.githubusercontent.com/108613686/178171478-2d857dbe-8f92-4099-8d4f-cd1846925e46.png|width=700px]]
 
+
+## How many colors can human see?
+
+[[https://user-images.githubusercontent.com/108613686/178172224-d2c24278-ad52-43d8-8e6b-70ba13f36854.png |width=700px]]
