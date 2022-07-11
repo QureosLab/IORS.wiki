@@ -12,10 +12,9 @@
   - Radiation can be thought of as a traveling wave characterized by the wavelength (or frequency, or wavenumber) and speed.  
   - Speed of light, $`c = 2.9979 \times 10^8 m/s`$  
   - Wavelength, $`\lambda`$ is the distance between two consecutive peaks or troughs in a wave.  
-    (units: LENGTH )  
   - Frequency, $` \tilde{\nu}  `$ is defined as the number of waves (cycles) per second that pass a given point in space.  
   - Wavenumber, $`\nu`$  is defined as a count of the number of wave crests (or troughs) in a given unit of length.  
-
+  - $` \nu = \tilde{\nu} / c = 1/ \lambda  `$  
 
 
 
