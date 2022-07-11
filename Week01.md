@@ -20,9 +20,15 @@ What is this thing that is used in each figure in common?
 * Remote  
   = From far  
 
-* Sensing 
+* Sensing  
   = To get information  
 
 * By what?  
   = Light (no ultrasound, no seismic wave)  
  
+
+#3 Why Remote Sensing?  
+* Broad area  
+* No need to visit  
+* Non-destructive  
+* Beyond what human eye can see  
