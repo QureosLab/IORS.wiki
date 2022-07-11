@@ -69,6 +69,10 @@
   - $`c`$ : speed of light in the medium  
 
 
+* Wein's displacement law  
+
+  [[https://user-images.githubusercontent.com/108613686/178266271-6c210059-3e3a-43a9-8d63-4de6a86bdff2.png |width = 600px]]  
+  [(image source)](https://heater.heat-tech.biz/infrared-panel-heater/science-of-the-infrared-rays/7742.html)  
 
 * Widely used classfication of spectrum  
 
