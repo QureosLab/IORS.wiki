@@ -34,7 +34,9 @@
 
   [[https://cdn.britannica.com/75/95275-050-5FC96002/Radio-waves-rays-light-gamma-ultraviolet-electromagnetic.jpg |width=700px]]  
 
-  [[https://www.researchgate.net/profile/Hamish-Sandeman/publication/288899855/figure/fig1/AS:669447522099214@1536620135657/The-electromagnetic-spectrum-showing-the-regions-of-interest-in-the-context-of.png |width=700px]]  
+
+  [[The-electromagnetic-spectrum-showing-the-regions-of-interest-in-the-context-of](https://user-images.githubusercontent.com/108613686/178252987-2e4427e4-50d4-4f33-a38f-b6d067273357.png |width=700px ]]  
+
 
 
 $`  `$ 
