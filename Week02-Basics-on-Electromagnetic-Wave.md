@@ -8,3 +8,6 @@
   [[https://user-images.githubusercontent.com/108613686/178210156-4b29948a-9cfe-4787-868b-c7f16f262a4b.png |width=500px]]  
 
 
+* Wave nature of radiation  
+  - Radiation can be thought of as a traveling wave characterized by the wavelength (or frequency, or wavenumber) and speed.  
+  - Speed of light, $c = 2.9979 \times 10^8 m/s $  
