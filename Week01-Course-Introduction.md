@@ -17,10 +17,9 @@
 * Ph.D research topic  
 -- Okavango Delta, Botswana  
   [[https://bluechillisa.com/wp-content/uploads/2020/11/XSL-191216-Okavango-conservation-credit-iStock-evenfh.jpg |width=700px]]  
-
- * The largetst inland delta in the world  
- * High bio-diversity  
- * Preservation  
+  - The largetst inland delta in the world  
+  - High bio-diversity  
+  - Preservation  
 
   [[https://images.mapsofworld.com/answers/2018/10/map-okavango-delta.jpg |width=700px]]  
   
