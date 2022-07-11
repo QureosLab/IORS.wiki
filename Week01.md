@@ -12,6 +12,13 @@
 
   [[https://images.mapsofworld.com/answers/2018/10/map-okavango-delta.jpg |width=700px]]  
   
+-- Thesis  
+  [[https://www.proquest.com/docview/905618756?pq-origsite=gscholar&fromopenview=true]]  
+
+  
+* Related papers  
+-- Kim, W., & Crawford, M. M. (2010). Adaptive classification for hyperspectral image data using manifold regularization kernel machines. IEEE Transactions on Geoscience and Remote Sensing, 48(11), 4110-4121.  
+
 
 ## Question 1  
 
