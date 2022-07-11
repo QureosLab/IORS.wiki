@@ -5,7 +5,7 @@
 * [Question #1]  
 What is this thing that is used in each figure in common?
 
-![image|320x271](https://user-images.githubusercontent.com/108613686/178170038-3ec03c6f-adc0-49cc-a64b-060006debe4b.png)
+![image|20x71](https://user-images.githubusercontent.com/108613686/178170038-3ec03c6f-adc0-49cc-a64b-060006debe4b.png)
 
 * Light (=Electromagnetic wave)
 
