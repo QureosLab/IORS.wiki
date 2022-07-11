@@ -1,6 +1,14 @@
 ## Lecturer Introduction
 
-* Wonkook Kim  
+* Wonkook Kim (김원국)  
+  Lived  
+  -- US for 9 years  
+  -- Japan for 8 years  
+  -- Seoul for 8 years  
+  -- Ansan for 6 years   
+  -- Busan for 5 years  
+  -- Gwangju for 4 years  
+ 
 * Education  
 -- B.S. : Seoul National University (지구환경시스템공학부)  
 -- M.S. : Purdue University, Department of Civil Engineering (Geomatics Major)  
