@@ -1,7 +1,7 @@
 ## Lecturer Introduction
 
 * Wonkook Kim (김원국)  
-  Lived  
+  Lived in    
   -- US for 9 years  
   -- Japan for 8 years  
   -- Seoul for 8 years  
