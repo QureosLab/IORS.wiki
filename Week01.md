@@ -2,8 +2,10 @@
 
 * Wonkook Kim  
 * Education  
--- B.S. : Seoul National University (지구환경시스템공학부)
--- 
+- B.S. : Seoul National University (지구환경시스템공학부)  
+- M.S. : Purdue University, Department of Civil Engineering (Geomatics Major)  
+- Ph.D. : Purdue University, Department of Civil Engineering (Geomatics Major)  
+ 
 
 
 ## What is Remote Sensing? 
