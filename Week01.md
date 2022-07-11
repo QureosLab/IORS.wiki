@@ -12,6 +12,8 @@
 
   [[https://images.mapsofworld.com/answers/2018/10/map-okavango-delta.jpg |width=700px]]  
 
+  [[https://media.istockphoto.com/photos/aerial-view-of-elephants-okavango-delta-botswana-africa-picture-id1157428187?k=20&m=1157428187&s=612x612&w=0&h=GaPJm3whp1Alsc9mkWWmVaHY9-9R8O5vsgcF4jy19Io= |width=700px]]
+
 
 ## Question 1  
 
@@ -19,6 +21,9 @@ What is this thing that is used in each figure in common?
 
    [[https://user-images.githubusercontent.com/108613686/178170038-3ec03c6f-adc0-49cc-a64b-060006debe4b.png  |width=700px]]
 
+ * The largetst inland delta in the world  
+ * The highest eco-diversity  
+ * 
 ## Light (=Electromagnetic wave)
 
 
