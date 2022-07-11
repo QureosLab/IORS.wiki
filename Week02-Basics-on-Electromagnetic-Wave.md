@@ -52,7 +52,8 @@
 # What determines the wavelength of light  
 
 * Planck's blackbody curve   
-  [[https://user-images.githubusercontent.com/108613686/178263322-d1f02e1e-3cf8-4f24-b385-1be92331d90d.png |width=700px ]]  
+
+   [[https://user-images.githubusercontent.com/108613686/178263322-d1f02e1e-3cf8-4f24-b385-1be92331d90d.png |width=700px ]]  
 
 
 * Widely used classfication of spectrum  
