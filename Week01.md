@@ -18,7 +18,7 @@
 
   
 * Related papers  
--- [Kim, W., & Crawford, M. M. (2010). Adaptive classification for hyperspectral image data using manifold regularization kernel machines. IEEE Transactions on Geoscience and Remote Sensing, 48(11), 4110-4121.](https://ieeexplore.ieee.org/abstract/document/5599864/?casa_token=5P-uC7Q4bCgAAAAA:CEIOZCtqXVJQoMNhG9JawGdkbHoyVIgKDjzj_6Xcm62Yqe1Dn-OGqNGgS-NozeJPOLGb91yos1Y)  
+[Kim, W., & Crawford, M. M. (2010). Adaptive classification for hyperspectral image data using manifold regularization kernel machines. IEEE Transactions on Geoscience and Remote Sensing, 48(11), 4110-4121.](https://ieeexplore.ieee.org/abstract/document/5599864/?casa_token=5P-uC7Q4bCgAAAAA:CEIOZCtqXVJQoMNhG9JawGdkbHoyVIgKDjzj_6Xcm62Yqe1Dn-OGqNGgS-NozeJPOLGb91yos1Y)  
   
 
 
