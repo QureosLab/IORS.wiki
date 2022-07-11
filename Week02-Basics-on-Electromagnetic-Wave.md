@@ -74,6 +74,9 @@
   [[https://user-images.githubusercontent.com/108613686/178266271-6c210059-3e3a-43a9-8d63-4de6a86bdff2.png |width = 600px]]  
   [(image source : Heat-Tech)](https://heater.heat-tech.biz/infrared-panel-heater/science-of-the-infrared-rays/7742.html)  
 
+  - $` \lambda_max  = b / T`$  
+  - , where $`b = 2898 `$ is the proportionality constant and $`T`$ is temperature  
+  
 * Widely used classfication of spectrum  
 
   [[https://user-images.githubusercontent.com/108613686/178260869-87c3db25-2562-43ba-a898-140b36ef40ac.png |width=700px ]]  
