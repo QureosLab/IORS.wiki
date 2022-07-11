@@ -9,4 +9,5 @@ What is this thing that is used in each figure in common?
 
 * Light (=Electromagnetic wave)
 
-![image](https://user-images.githubusercontent.com/108613686/178170269-f2b65d2a-f682-4179-9b35-797d8339590b.png)
+[[https://user-images.githubusercontent.com/108613686/178171478-2d857dbe-8f92-4099-8d4f-cd1846925e46.png|width=800px]]
+
