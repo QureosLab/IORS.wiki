@@ -40,6 +40,11 @@
   [[https://user-images.githubusercontent.com/108613686/178252987-2e4427e4-50d4-4f33-a38f-b6d067273357.png |width=700px ]]  
 
 
+# Particulate nature of radiation  
+
+* The energy of a photon  
+  - $`E_photon = h \tilde{\nu}  = h c /\lambda = hc\nu  `$   
+    where h is Plank’s constant (h = 6.6256x10-34 J s)
 
 $`  `$ 
 $`a^2 + b^2 = c^2`$
