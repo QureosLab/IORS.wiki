@@ -10,6 +10,7 @@
 -- Okavango Delta, Botswana  
   [[https://bluechillisa.com/wp-content/uploads/2020/11/XSL-191216-Okavango-conservation-credit-iStock-evenfh.jpg |width=700px]]
 
+  [[https://images.mapsofworld.com/answers/2018/10/map-okavango-delta.jpg |width=700px]]  
 
 
 ## Question 1  
