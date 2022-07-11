@@ -12,6 +12,7 @@
   - Radiation can be thought of as a traveling wave characterized by the wavelength (or frequency, or wavenumber) and speed.  
   - Speed of light, $`c = 2.9979 \times 10^8 m/s`$  
   - Wavelength, $`\lambda`$ is the distance between two consecutive peaks or troughs in a wave.  
+  - Frequency, $` \tilde{\nu}  `$ is defined as the number of waves (cycles) per second that pass a given point in space.   
 
 $`a^2 + b^2 = c^2`$
 
