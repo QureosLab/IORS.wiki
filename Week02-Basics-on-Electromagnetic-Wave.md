@@ -19,10 +19,10 @@
 
 * Units of the variables  
   - Wavelength : LENGTH ($`\AA, nm, \mu m `$ )  
-    1 $`\AA (angstrom) = 1 \times 10^{-10} `$  
-    1 $`nm (nanometer) = 1 \times 10^{-9} `$  
-    1 $`\mu m (micrometer) = 1 \times 10^{-6} `$  
-    1 $`mm (millimeter) = 1 \times 10^{-3} `$  
+    1 $`\AA`$ $`(angstrom) = 1 \times 10^{-10} `$  
+    1 $`nm`$ $`(nanometer) = 1 \times 10^{-9} `$  
+    1 $`\mu m`$ $`(micrometer) = 1 \times 10^{-6} `$  
+    1 $`mm`$ $`(millimeter) = 1 \times 10^{-3} `$  
   - Frequency : TIME$`^{-1}`$  
     Hz or Herz = 1/second  
   - Wavenumber : LENGTH$`^{-1}`$  
