@@ -85,7 +85,7 @@
   - where 
      - $`F`$ is the radiant flux [$`Wm^{-2}`$]  
      - $`T`$ is blackbody temperature [$`K`$]  
-     - $`\sigma_b`$ is the Stefan-Boltzmann constant [$`\sigma_b = 5.671 \times 10^{-8} Wm^{-2}K^{-4}`$]  
+     - $`\sigma_b`$ is the Stefan-Boltzmann constant ($`\sigma_b = 5.671 \times 10^{-8} Wm^{-2}K^{-4}`$)  
 
 * Widely used classfication of spectrum  
 
