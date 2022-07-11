@@ -15,12 +15,11 @@
 * Thesis  
    [Manifold learning for robust classification of hyperspectral data, 2011](https://www.proquest.com/docview/905618756?pq-origsite=gscholar&fromopenview=true)  
 
-
-  
 * Related papers  
 [Kim, W., & Crawford, M. M. (2010). Adaptive classification for hyperspectral image data using manifold regularization kernel machines. IEEE Transactions on Geoscience and Remote Sensing, 48(11), 4110-4121.](https://ieeexplore.ieee.org/abstract/document/5599864/?casa_token=5P-uC7Q4bCgAAAAA:CEIOZCtqXVJQoMNhG9JawGdkbHoyVIgKDjzj_6Xcm62Yqe1Dn-OGqNGgS-NozeJPOLGb91yos1Y)  
-  
 
+* Land Cover Classification   
+  [[fig1_adpative_manifold](https://user-images.githubusercontent.com/108613686/178192099-6f5c7cbb-d0aa-4406-b2ad-29ec3b398d94.PNG |width=700px]]
 
 ## Question 1  
 
