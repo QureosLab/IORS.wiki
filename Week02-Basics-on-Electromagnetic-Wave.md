@@ -43,6 +43,7 @@
 # Particulate nature of radiation  
 
 * The energy of a photon  
+
   - $`E_{photon} = h \tilde{\nu}  = h c /\lambda = hc\nu  `$   
     where $`h`$ is Plank’s constant ($`h = 6.6256 \times 10^{-34} J\cdot s `$)  
 
