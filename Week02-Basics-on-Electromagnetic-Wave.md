@@ -49,6 +49,12 @@
 
   [[https://user-images.githubusercontent.com/108613686/178252987-2e4427e4-50d4-4f33-a38f-b6d067273357.png |width=700px ]]  
 
+# What determines the wavelength of light  
+
+* Planck's blackbody curve   
+  [[https://user-images.githubusercontent.com/108613686/178263322-d1f02e1e-3cf8-4f24-b385-1be92331d90d.png |width=700px ]]  
+
+
 * Widely used classfication of spectrum  
 
   [[https://user-images.githubusercontent.com/108613686/178260869-87c3db25-2562-43ba-a898-140b36ef40ac.png |width=700px ]]  
