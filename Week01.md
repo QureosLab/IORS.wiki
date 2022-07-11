@@ -12,7 +12,6 @@
 
   [[https://images.mapsofworld.com/answers/2018/10/map-okavango-delta.jpg |width=700px]]  
   
- [[https://media.istockphoto.com/photos/aerial-view-of-elephants-okavango-delta-botswana-africa-picture-id1157428800?k=20&m=1157428800&s=612x612&w=0&h=UXSX6rxapD8gAHL1BLHOM6rvFs6solrZE_sgi5akzeU=]]
 
 ## Question 1  
 
