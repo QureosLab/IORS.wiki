@@ -30,7 +30,15 @@
   - Wavenumber : LENGTH$`^{-1}`$  
     - $`cm^{-1}`$  
 
-* Spectrum  
+* Particulate nature of radiation  
+
+ - The energy of a photon is 
+ - $`E_{photon} = h \tilde{\nu}  = h c /\lambda = hc\nu  `$   
+    where $`h`$ is Plank’s constant ($`h = 6.6256 \times 10^{-34} J\cdot s `$)  
+
+# Spectrum  
+
+* Definition (Collins English Dictionary) : The spectrum is the range of different colours which is produced when light passes through a glass prism or through a drop of water.  
 
   [[https://mynasadata.larc.nasa.gov/sites/default/files/inline-images/Electromagnetic_Spectrum_Diagram%20flipped_FINAL.png |width=700px]]  
 
@@ -40,12 +48,6 @@
   [[https://user-images.githubusercontent.com/108613686/178252987-2e4427e4-50d4-4f33-a38f-b6d067273357.png |width=700px ]]  
 
 
-# Particulate nature of radiation  
-
-* The energy of a photon  
-
-  - $`E_{photon} = h \tilde{\nu}  = h c /\lambda = hc\nu  `$   
-    where $`h`$ is Plank’s constant ($`h = 6.6256 \times 10^{-34} J\cdot s `$)  
 
 $`  `$ 
 $`a^2 + b^2 = c^2`$
