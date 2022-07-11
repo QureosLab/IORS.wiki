@@ -82,12 +82,13 @@
   - The total power (energy per unit time) emitted by a blackbody, per unit surface area of the blackbody, varies as the fourth power of temperature.  
 
   - $` F = \pi B(T)  = \sigma_{b} T^4  `$  
+
     where 
      - $`F`$ is the radiant flux [$`Wm^{-2}`$]  
      - $`T`$ is blackbody temperature [$`K`$]  
      - $`\sigma_b`$ is the Stefan-Boltzmann constant ($`\sigma_b = 5.671 \times 10^{-8} Wm^{-2}K^{-4}`$)  
 
-  - $`B(T) = \int_{0}^{\inf} B_{\lambda}(T) d\lambda  `$  
+  - $`B(T) = \int_{0}^{\infty} B_{\lambda}(T) d\lambda  `$  
 
 * Widely used classfication of spectrum  
 
