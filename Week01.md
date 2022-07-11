@@ -8,7 +8,11 @@
  
 * Ph.D research topic  
 -- Okavango Delta, Botswana  
-  [[https://bluechillisa.com/wp-content/uploads/2020/11/XSL-191216-Okavango-conservation-credit-iStock-evenfh.jpg |width=700px]]
+  [[https://bluechillisa.com/wp-content/uploads/2020/11/XSL-191216-Okavango-conservation-credit-iStock-evenfh.jpg |width=700px]]  
+
+ * The largetst inland delta in the world  
+ * High bio-diversity  
+ * Preservation  
 
   [[https://images.mapsofworld.com/answers/2018/10/map-okavango-delta.jpg |width=700px]]  
   
@@ -25,15 +29,26 @@
   [[https://user-images.githubusercontent.com/108613686/178192099-6f5c7cbb-d0aa-4406-b2ad-29ec3b398d94.PNG |width=700px]]  
 [(Kim et al., 2010)](https://ieeexplore.ieee.org/abstract/document/5599864/?casa_token=5P-uC7Q4bCgAAAAA:CEIOZCtqXVJQoMNhG9JawGdkbHoyVIgKDjzj_6Xcm62Yqe1Dn-OGqNGgS-NozeJPOLGb91yos1Y)  
 
+* Major features of the study  
+  -- EO-1 Hyperspectral Data  
+  -- Machine Learning  
+  -- Land Cover Classification  
+
+* Post-Doc Career at NOAA (National Oceanic and Atmospheric Administration)  
+
+  [[https://304ljw4amcep3ali496xph6b-wpengine.netdna-ssl.com/wp-content/uploads/2019/05/NOAA-National-Center-for-Weather-and-Climate-Prediction-Exterior-Entrance-1900-1600x1069.jpg |width=700px]]  
+
+
+
+
+
 ## Question 1  
 
 What is this thing that is used in each figure in common?
 
    [[https://user-images.githubusercontent.com/108613686/178170038-3ec03c6f-adc0-49cc-a64b-060006debe4b.png  |width=700px]]
 
- * The largetst inland delta in the world  
- * The highest eco-diversity  
- * 
+
 ## Light (=Electromagnetic wave)
 
 
