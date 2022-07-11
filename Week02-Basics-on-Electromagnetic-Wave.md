@@ -12,4 +12,4 @@
   - Radiation can be thought of as a traveling wave characterized by the wavelength (or frequency, or wavenumber) and speed.  
   - Speed of light, $c = 2.9979 \times 10^8 m/s $  
 
-![\Large x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}]  
+$`a^2 + b^2 = c^2`$
