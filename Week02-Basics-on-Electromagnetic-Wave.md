@@ -15,6 +15,7 @@
   - Frequency, $` \tilde{\nu}  `$ is defined as the number of waves (cycles) per second that pass a given point in space.  
   - Wavenumber, $`\nu`$  is defined as a count of the number of wave crests (or troughs) in a given unit of length.  
   - $` \nu = \tilde{\nu} / c = 1/ \lambda  `$  
+  - $` c = \lambda \cdot \tilde{\nu}   `$  
 
 
 
