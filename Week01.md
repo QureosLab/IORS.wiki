@@ -1,3 +1,11 @@
+## Lecturer
+
+* Wonkook Kim  
+* Education  
+-- B.S. : Seoul National University (지구환경시스템공학부)
+-- 
+
+
 ## What is Remote Sensing? 
 
 ### [Question #1]  
