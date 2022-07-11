@@ -6,6 +6,11 @@
 -- M.S. : Purdue University, Department of Civil Engineering (Geomatics Major)  
 -- Ph.D. : Purdue University, Department of Civil Engineering (Geomatics Major)  
  
+* Ph.D research topic  
+
+-- Okavango Delta, Botswana  
+[[https://bluechillisa.com/wp-content/uploads/2020/11/XSL-191216-Okavango-conservation-credit-iStock-evenfh.jpg |width=700px]]
+
 
 
 ## What is Remote Sensing? 
