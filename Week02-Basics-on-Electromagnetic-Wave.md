@@ -39,6 +39,8 @@
 # Spectrum  
 
 * Definition (Collins English Dictionary) : The spectrum is the range of different colours which is produced when light passes through a glass prism or through a drop of water.  
+  - (Plural) spectra  
+
 
   [[https://mynasadata.larc.nasa.gov/sites/default/files/inline-images/Electromagnetic_Spectrum_Diagram%20flipped_FINAL.png |width=700px]]  
 
