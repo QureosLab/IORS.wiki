@@ -74,8 +74,8 @@
   [[https://user-images.githubusercontent.com/108613686/178266271-6c210059-3e3a-43a9-8d63-4de6a86bdff2.png |width = 600px]]  
   [(image source : Heat-Tech)](https://heater.heat-tech.biz/infrared-panel-heater/science-of-the-infrared-rays/7742.html)  
 
-  - $` \lambda_max  = b / T`$  
-  - , where $`b = 2898 `$ is the proportionality constant and $`T`$ is temperature  
+  - $` \lambda_{max}  = b / T`$  
+  - , where $` \lambda_{max}`$ is the wavelength of maximum intensity, $`b = 2898 `$ is the proportionality constant, and $`T`$ is temperature  
   
 * Widely used classfication of spectrum  
 
