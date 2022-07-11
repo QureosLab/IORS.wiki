@@ -30,9 +30,9 @@
 [(Kim et al., 2010)](https://ieeexplore.ieee.org/abstract/document/5599864/?casa_token=5P-uC7Q4bCgAAAAA:CEIOZCtqXVJQoMNhG9JawGdkbHoyVIgKDjzj_6Xcm62Yqe1Dn-OGqNGgS-NozeJPOLGb91yos1Y)  
 
 * Major features of the study  
-  -- EO-1 Hyperspectral Data  
-  -- Machine Learning  
-  -- Land Cover Classification  
+  - EO-1 Hyperspectral Data  
+  - Machine Learning  
+  - Land Cover Classification  
 
 * University of Maryland, College Park, MD  
    [[http://res.cloudinary.com/simpleview/image/upload/v1556568108/clients/princegeorgesmd/PGCVB0917_UMD_Aerial_2__4412b5cb-6ac9-417c-8a67-dee5e9c963ab.jpg |width=700px]]  
