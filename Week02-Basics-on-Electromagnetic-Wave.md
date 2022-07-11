@@ -13,3 +13,7 @@
   - Speed of light, $c = 2.9979 \times 10^8 m/s $  
 
 $`a^2 + b^2 = c^2`$
+
+```math
+e^{i\pi} + 1 = 0
+```
