@@ -70,6 +70,8 @@
 </div></div><div></div><div></div></div></div><div class="wDYxhc NFQFxe viOShc LKPcQc" data-md="471" lang="en-KR" style="clear: both; color: rgb(32, 33, 36); font-family: arial, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><div><div class="V3FYCf"><div class="wDYxhc" data-md="61" lang="en-KR" style="clear: none;"><br class="Apple-interchange-newline"><!--EndFragment-->
 </body>
 </html>
+
+
 * Widely used classfication of spectrum  
 
   [[https://user-images.githubusercontent.com/108613686/178260869-87c3db25-2562-43ba-a898-140b36ef40ac.png |width=700px ]]  
@@ -81,7 +83,9 @@ $`a^2 + b^2 = c^2`$
 
 ```math
 e^{i\pi} + 1 = 0
-```B(\nu, T)= \frac {2h\nu^3}{c^2} \frac {1}{\frac {hv}{e k_B T}-1}
+```
+
+B(\nu, T)= \frac {2h\nu^3}{c^2} \frac {1}{\frac {hv}{e k_B T}-1}
 B	=	[spectral radiance of a body](https://www.google.com/search?newwindow=1&hl=en&cs=0&sxsrf=ALiCzsZCy2yQsIhPEsXRFGsaFv8AGe3jeA:1657542275818&q=Radiance&stick=H4sIAAAAAAAAAOPgE-LUz9U3MEwyji9RAjONcpONkrW0spOt9FNTSpMTSzLz8_TT8otyS3MSraC0QmZuYnqqQmJecXlq0SNGE26Blz_uCUtpT1pz8hqjKhdXcEZ-uWteSWZJpZA4FxuUxSvFzYWwgWcRK0dQYkpmYl5yKgDMCnjwhgAAAA&sa=X&ved=2ahUKEwjwubGU6vD4AhUZM94KHYpgA14Q24YFegQIChAC)
 \nu	=	frequency
 T	=	[absolute temperature](https://www.google.com/search?newwindow=1&hl=en&cs=0&sxsrf=ALiCzsZCy2yQsIhPEsXRFGsaFv8AGe3jeA:1657542275818&q=Thermodynamic+temperature&stick=H4sIAAAAAAAAAOPgE-LUz9U3MEwyji9R4gAxkzJMLbS0spOt9FNTSpMTSzLz8_TT8otyS3MSraC0QmZuYnqqQmJecXlq0SNGY26Blz_uCUtpTVpz8hqjChdXcEZ-uWteSWZJpZAYFxuUxSPFxQW3gGcRq2RIRmpRbn5KZV5ibmayQklqbkFqUWJJaVEqAK5IKaWVAAAA&sa=X&ved=2ahUKEwjwubGU6vD4AhUZM94KHYpgA14Q24YFegQIChAD)
