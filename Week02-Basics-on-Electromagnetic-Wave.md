@@ -28,6 +28,10 @@
   - Wavenumber : LENGTH$`^{-1}`$  
     - $`cm^{-1}`$  
 
+* Spectrum  
+
+  [[https://mynasadata.larc.nasa.gov/sites/default/files/inline-images/Electromagnetic_Spectrum_Diagram%20flipped_FINAL.png |width=700px]]  
+
 
 $`  `$ 
 $`a^2 + b^2 = c^2`$
