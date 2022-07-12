@@ -76,6 +76,7 @@ numerically equal to the square of the radius
 
 
 * Spectral integration  
+  
   - Radiative quantities can be spectrally integrated (e.g., in energy balance calculations: SW and LW).  
   - For example, the downwelling shortwave (SW) flux is  
 ```math
@@ -83,6 +84,7 @@ numerically equal to the square of the radius
 ```
 
 * Photosynthetically Active Radiation (PAR)  
+  
   - designates the spectral range of solar light from 0.4 to 0.7 $`\mu`$m that photosynthetic organisms are able to use in the process of photosynthesis  
 ```math
    dF_{PAR}^{down} = \int_{0.4 \mu m}^{0.7 \mu m} F_{\lambda}^{down} d\lambda     
