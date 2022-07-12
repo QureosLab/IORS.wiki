@@ -22,6 +22,10 @@
 
   [[https://user-images.githubusercontent.com/108613686/178484363-a85c2ff2-62aa-46ab-a350-705e47e5b6df.png |width=600px]]  
 
+  * Geodetic terminologies  
+
+  [[https://user-images.githubusercontent.com/108613686/178484578-2ebb754d-dca1-44ab-a915-435c3212e0dc.png |width = 400px]]  
+
 
 
   
