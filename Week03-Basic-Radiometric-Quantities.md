@@ -66,11 +66,12 @@ numerically equal to the square of the radius
 
 ```math
    dF_{\lambda}^{up} = \int_{2\pi}^{} I_{\lambda}^{up}(\overrightarrow{\Omega}) \overrightarrow{n} d\Omega   
-   dF_{\lambda}^{up} = \int_{0}^{2\pi} \int_{0}^{\pi/2} I_{\lambda}^{up}(\theta,\phi) cos(\theta) sin(\theta) d\theta d\phi  
-                     = \int_{0}^{2\pi} \int_{0}^{1} I_{\lambda}^{up}(\theta,\phi) \mu d\mu d\phi   
+   dF_{\lambda}^{up} = \int_{0}^{2\pi}\int_{0}^{\pi/2} I_{\lambda}^{up}(\theta,\phi) cos(\theta) sin(\theta) d\theta d\phi  
+                     = \int_{0}^{2\pi}\int_{0}^{1} I_{\lambda}^{up}(\theta,\phi) \mu d\mu d\phi   
 ```
 , where $`\mu = cos(\theta)`$  
 
+  - Illustration of intensity integration   
      [[https://user-images.githubusercontent.com/108613686/178448264-73726cf1-f8eb-4806-80b3-fad206db22a7.png |width=300px]]  
 
 
