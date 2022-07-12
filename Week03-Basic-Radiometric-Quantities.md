@@ -5,7 +5,7 @@ unit wavelength (or frequency) range per unit solid angle per unit area perpendi
 the given direction.  
 
 ```math
-   dI_{\lambda} = \frac{dE_{\lambda}}{cos(\theta) \cdot d\omega \cdot dt \cdot dA \cdot d\lambda}  
+   dI_{\lambda} = \frac{dE_{\lambda}}{cos(\theta) \cdot d\Omega \cdot dt \cdot dA \cdot d\lambda}  
 ```
 
   - $`I_{\lambda}`$ is called **monochromatic** intensity.  
@@ -20,7 +20,7 @@ numerically equal to the square of the radius
     - The units of solid angle is steradian (sr)  
 
 ```math
-   \omega = \frac{A}{r^2}  
+   \Omega = \frac{A}{r^2}  
 ```
  
 
