@@ -29,7 +29,7 @@
 
 2. Geoid  
 
-  [[https://user-images.githubusercontent.com/108613686/178484895-e4c328ae-3fca-4aff-9709-ec5dad156320.png |width= 600px]]  
+     [[https://user-images.githubusercontent.com/108613686/178484895-e4c328ae-3fca-4aff-9709-ec5dad156320.png |width= 450px]]  
 
 
 
