@@ -24,13 +24,17 @@ numerically equal to the square of the radius
 ```
  
  - A differential solid angle can be expressed as  
-    $` d\Omega = \frac{dA}{r^2} = sin(\theta)d\theta d\phi `$  
+    $` d\Omega = \frac{dA}{r^2} = sin(\theta)d\theta d\phi `$   
+
  - using that a differential area is  
     $` dA = (r d\theta)(r sin(\theta) d\phi) `$   
- - Solid angle of a unit sphere is $`4\pi`$  
+
+ - Solid angle of a unit sphere is $`4\pi`$   
+
  - What is the solid angle of the Sun from the Earth?  
     - The distance from the Sun to the Earth, $`D=1.5 \times 10^8`$ km  
-    - The radius of the Sun, $`R_{sun}` = 6.96 \times 10^5$ km 
+    - The radius of the Sun, $`R_{sun} = 6.96 \times 10^5 `$ km 
+
 ```math
  \Omega  = \frac{\phi R_s^2}{D^2} = 6.76 \times 10^{-5}  
 ```
