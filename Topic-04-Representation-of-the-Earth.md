@@ -24,7 +24,7 @@
 
   * Geodetic terminologies  
 
-    [[https://user-images.githubusercontent.com/108613686/178484578-2ebb754d-dca1-44ab-a915-435c3212e0dc.png |width = 300px]]  
+    [[https://user-images.githubusercontent.com/108613686/178484578-2ebb754d-dca1-44ab-a915-435c3212e0dc.png |width = 500px]]  
 
 
 
