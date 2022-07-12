@@ -56,6 +56,11 @@ numerically equal to the square of the radius
 
 * The units of flux is $` J sec^{-1} m^{-2} \mu m^{-1} = W m^{-2} \mu m^{-1} `$  
 
+```math
+   dF_{\lambda} = \int_{\Omega}^{} I_{\lambda} cos(\theta) d\Omega   
+```
+
+
 
 $`  `$ 
 $`a^2 + b^2 = c^2`$
