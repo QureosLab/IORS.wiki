@@ -1,6 +1,7 @@
 # Shape of the Earth  
 
- * Which one?
+ * Which one do you believe?   
+
   [[https://user-images.githubusercontent.com/108613686/178456187-068d195f-24af-45d9-aec2-cddc44ebc5c7.png |width = 600px]]  
 
  * Flat earth  
