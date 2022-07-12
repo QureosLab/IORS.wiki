@@ -3,7 +3,7 @@
   * **Radiance** is defined as radiant energy in a given direction per unit time per 
 unit wavelength (or frequency) range per unit solid angle per unit area perpendicular to 
 the given direction.  
-   - 복사휘도  
+    - 복사휘도  
 
 ```math
    dI_{\lambda} = \frac{dE_{\lambda}}{cos(\theta) \cdot d\Omega \cdot dt \cdot dA \cdot d\lambda}  
@@ -47,7 +47,7 @@ numerically equal to the square of the radius
     - If intensity does not depend on the direction, the electromagnetic field is said to be **isotropic**.   
     - If intensity does not depend on position the field is said to be **homogeneous**.    
 
-# Flux (or irradiance)  
+# Flux (irradiance)  
 
 * **Flux** is defined as radiant energy in a given direction per unit time per unit wavelength (or frequency) range per unit area perpendicular to the given direction  
   - 복사조도  
