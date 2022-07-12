@@ -18,11 +18,23 @@ the given direction.
   - **Solid angle** is the angle subtended at the center of a sphere by an area on its surface 
 numerically equal to the square of the radius  
     - The units of solid angle is steradian (sr)  
-
+    
 ```math
    \Omega = \frac{A}{r^2}  
 ```
  
+ - A differential solid angle can be expressed as  
+    $` d\Omega = \frac{dA}{r^2} = sin(\theta)d\theta d\phi `$  
+ - using that a differential area is  
+    $` dA = (r d\theta)(r sin(\theta) d\phi) `$   
+ - Solid angle of a unit sphere is $`4\pi`$  
+ - What is the solid angle of the Sun from the Earth?  
+    - The distance from the Sun to the Earth, $`D=1.5 \times 10^8`$ km  
+    - The radius of the Sun, $`R_{sun}` = 6.96 \times 10^5$ km 
+```math
+ \Omega  = \frac{\phi R_s^2}{D^2} = 6.76 \times 10^{-5}  
+```
+  
 
 $`  `$ 
 $`a^2 + b^2 = c^2`$
