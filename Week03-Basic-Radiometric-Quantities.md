@@ -5,7 +5,7 @@ unit wavelength (or frequency) range per unit solid angle per unit area perpendi
 the given direction.  
 
 ```math
-   dI_{\lambda} = \frac{dE_{\lambda}}{cos(\theta) d\omega dt dA d\lambda}  
+   dI_{\lambda} = \frac{dE_{\lambda}}{cos(\theta) \cdot d\omega \cdot dt \cdot dA \cdot d\lambda}  
 ```
 
 
