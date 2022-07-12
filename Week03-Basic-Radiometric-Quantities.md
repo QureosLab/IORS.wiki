@@ -4,7 +4,16 @@
 unit wavelength (or frequency) range per unit solid angle per unit area perpendicular to 
 the given direction.  
 
-  -   
+```math
+   dI\lambda = /frac{dE_{\lambda}}{cos(\theta) d\omega dt dA d\lambda}  
+```
+
 
   [[https://user-images.githubusercontent.com/108613686/178381749-c5620543-c6e0-49f2-8317-eb83c8c83582.png |width=700px ]]  
 
+$`  `$ 
+$`a^2 + b^2 = c^2`$
+
+```math
+e^{i\pi} + 1 = 0
+```
