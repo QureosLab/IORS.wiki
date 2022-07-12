@@ -14,6 +14,16 @@ the given direction.
 
   [[https://user-images.githubusercontent.com/108613686/178381749-c5620543-c6e0-49f2-8317-eb83c8c83582.png |width=700px ]]  
 
+
+  - **Solid angle** is the angle subtended at the center of a sphere by an area on its surface 
+numerically equal to the square of the radius  
+    - The units of solid angle is steradian (sr)  
+
+```math
+   \omega = \frac{A}{r^2}  
+```
+ 
+
 $`  `$ 
 $`a^2 + b^2 = c^2`$
 
