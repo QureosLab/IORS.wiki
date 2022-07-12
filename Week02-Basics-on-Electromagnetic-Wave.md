@@ -99,7 +99,7 @@
   [(image source: tutorstate.livejournal.com)](https://tutorstate.livejournal.com/1203909.html)  
 
 * Angles   
-  - How many variables neede to specify a **direction** in 3D space?  
+  - How many variables needed to specify a **direction** in 3D space?  
   - Azimuth(방위각), zenith(천정각), elevation angle(고도각)   
   - Usage : solar zenith angle, sun elevation, viewing zenith angle, satellite zenith angle, etc..  
 
