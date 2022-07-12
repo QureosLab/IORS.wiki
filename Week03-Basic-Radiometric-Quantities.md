@@ -10,6 +10,8 @@ the given direction.
 
   - $`I_{\lambda}`$ is called **monochromatic** intensity.  
 
+  - The unit of intensity (or radiance) is $` J sec^{-1} sr^{-1} m^{-2} \mu m^{-1} = W sr^{-1} m^{-2}  `$  
+
   [[https://user-images.githubusercontent.com/108613686/178381749-c5620543-c6e0-49f2-8317-eb83c8c83582.png |width=700px ]]  
 
 $`  `$ 
