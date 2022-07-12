@@ -10,7 +10,7 @@
 
  * Spherical earth  
 
-        [[https://user-images.githubusercontent.com/108613686/178456639-98ea9ced-16fb-424c-8bb0-db3319eab271.png |width = 400px]]
+   [[https://user-images.githubusercontent.com/108613686/178456639-98ea9ced-16fb-424c-8bb0-db3319eab271.png |width = 400px]]  
 
  * How to represent the earth?  
 
