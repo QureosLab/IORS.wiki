@@ -16,6 +16,12 @@
 
   [[https://user-images.githubusercontent.com/108613686/178457238-0e50f381-059d-4ed9-a413-d9347ede1069.png |width =600px]]  
 
+# Representation of the Earth 
+
+1. Ellipsoid  
+
+  [[https://user-images.githubusercontent.com/108613686/178484363-a85c2ff2-62aa-46ab-a350-705e47e5b6df.png |width=600px]]  
+
 
 
   
