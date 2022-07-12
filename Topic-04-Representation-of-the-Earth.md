@@ -24,7 +24,12 @@
 
   * Geodetic terminologies  
 
-    [[https://user-images.githubusercontent.com/108613686/178484578-2ebb754d-dca1-44ab-a915-435c3212e0dc.png |width = 500px]]  
+    [[https://user-images.githubusercontent.com/108613686/178484578-2ebb754d-dca1-44ab-a915-435c3212e0dc.png |width = 550px]]  
+
+
+2. Geoid  
+
+  [[https://user-images.githubusercontent.com/108613686/178484895-e4c328ae-3fca-4aff-9709-ec5dad156320.png |width= 600px]]  
 
 
 
