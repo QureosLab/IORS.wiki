@@ -1,0 +1,15 @@
+# Shape of the Earth  
+
+ * Which one?
+  [[https://user-images.githubusercontent.com/108613686/178456187-068d195f-24af-45d9-aec2-cddc44ebc5c7.png |width = 600px]]  
+
+ * Flat earth  
+
+  [[https://user-images.githubusercontent.com/108613686/178456447-cbc53666-3422-4960-9d70-4f0067ffa4fd.png |width = 600px]]  
+
+ * Spherical earth  
+  [[https://user-images.githubusercontent.com/108613686/178456639-98ea9ced-16fb-424c-8bb0-db3319eab271.png |width = 600px]]  
+
+
+
+
