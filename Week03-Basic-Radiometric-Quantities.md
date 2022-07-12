@@ -41,10 +41,21 @@ numerically equal to the square of the radius
   
  - Properties of intensity (or radiance)  
     - In general, intensity is a function of the coordinates ($`\overrightarrow{r}`$), direction($`\overrightarrow{\Omega}`$), wavelength, and time.  
-    - Thus, it dependes on seven independent variables: three in space, two in angle, one in wavelength, and one in time.  
+    - Thus, it dependes on **seven** independent variables: **three** in space, **two** in angle, **one** in wavelength, and **one** in time.  
     - Intensity, as a function of position and direction, gives a complete description of the electromagnetic field.   
     - If intensity does not depend on the direction, the electromagnetic field is said to be **isotropic**.   
     - If intensity does not depend on position the field is said to be **homogeneous**.    
+
+# Flux (or irradiance)  
+
+* **Flux** is defined as radiant energy in a given direction per unit time per unit wavelength (or frequency) range per unit area perpendicular to the given direction  
+
+```math
+   dF_{\lambda} = \frac{dE_{\lambda}}{\cdot dt \cdot dA \cdot d\lambda}  
+```
+
+* The units of flux is $` J sec^{-1} m^{-2} \mu m^{-1} = W m^{-2} \mu m^{-1} `$  
+
 
 $`  `$ 
 $`a^2 + b^2 = c^2`$
