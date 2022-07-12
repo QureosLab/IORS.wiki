@@ -20,7 +20,7 @@
 
 1. Ellipsoid  
 
-  [[https://user-images.githubusercontent.com/108613686/178484363-a85c2ff2-62aa-46ab-a350-705e47e5b6df.png |width=600px]]  
+      [[https://user-images.githubusercontent.com/108613686/178484363-a85c2ff2-62aa-46ab-a350-705e47e5b6df.png |width=600px]]  
 
   * Geodetic terminologies  
 
