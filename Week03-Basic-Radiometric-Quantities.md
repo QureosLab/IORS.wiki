@@ -36,7 +36,7 @@ numerically equal to the square of the radius
     - The radius of the Sun, $`R_{sun} = 6.96 \times 10^5 `$ km 
 
 ```math
- \Omega  = \frac{\phi R_s^2}{D^2} = 6.76 \times 10^{-5}  
+ \Omega  = \frac{\pi R_s^2}{D^2} = 6.76 \times 10^{-5}  
 ```
   
  - Properties of intensity (or radiance)  
