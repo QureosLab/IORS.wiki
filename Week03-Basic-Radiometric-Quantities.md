@@ -67,7 +67,7 @@ numerically equal to the square of the radius
 ```math
    dF_{\lambda}^{up} = \int_{2\pi}^{} I_{\lambda}^{up}(\overrightarrow{\Omega}) \overrightarrow{n} d\Omega   
 ```
-  [[https://user-images.githubusercontent.com/108613686/178448264-73726cf1-f8eb-4806-80b3-fad206db22a7.png |width=500px]]  
+  [[https://user-images.githubusercontent.com/108613686/178448264-73726cf1-f8eb-4806-80b3-fad206db22a7.png |width=200px]]  
 
 
 
