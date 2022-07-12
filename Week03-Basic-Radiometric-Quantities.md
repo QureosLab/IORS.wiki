@@ -69,9 +69,9 @@ numerically equal to the square of the radius
    dF_{\lambda}^{up} = \int_{0}^{2\pi}\int_{0}^{\pi/2} I_{\lambda}^{up}(\theta,\phi) cos(\theta) sin(\theta) d\theta d\phi  
                      = \int_{0}^{2\pi}\int_{0}^{1} I_{\lambda}^{up}(\theta,\phi) \mu d\mu d\phi   
 ```
-, where $`\mu = cos(\theta)`$  
+   , where $`\mu = cos(\theta)`$  
 
-  - Illustration of intensity integration   
+  - Illustration of radiance cone and the normal   
      [[https://user-images.githubusercontent.com/108613686/178448264-73726cf1-f8eb-4806-80b3-fad206db22a7.png |width=300px]]  
 
 
