@@ -8,7 +8,7 @@ the given direction.
    dI_{\lambda} = \frac{dE_{\lambda}}{cos(\theta) \cdot d\omega \cdot dt \cdot dA \cdot d\lambda}  
 ```
 
-  - $`I_{\lambda}`$ is called **monochromatic** intensity.  
+    - $`I_{\lambda}`$ is called **monochromatic** intensity.  
 
   [[https://user-images.githubusercontent.com/108613686/178381749-c5620543-c6e0-49f2-8317-eb83c8c83582.png |width=700px ]]  
 
