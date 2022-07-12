@@ -99,7 +99,9 @@
   [(image source: tutorstate.livejournal.com)](https://tutorstate.livejournal.com/1203909.html)  
 
 * Angles   
-  - Azimuth(방위각), zenith(천정각), elevation angle(고도각)  
+  - Azimuth(방위각), zenith(천정각), elevation angle(고도각)   
+  - Usage : solar zenith angle, sun elevation, viewing zenith angle, satellite zenith angle, etc..  
+
  [[https://user-images.githubusercontent.com/108613686/178395332-be142886-a318-4339-a443-d84c8f869a88.PNG |width = 600px]]  
 
 * Widely used classfication of spectrum  
