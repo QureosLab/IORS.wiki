@@ -59,14 +59,14 @@ numerically equal to the square of the radius
 * Monochromatic flux is the integration of normal component of monochromatic intensity over a certain solid angle.  
 
 ```math
-   dF_{\lambda} = \int_{\Omega}^{} I_{\lambda} cos(\theta) d\Omega   
+   F_{\lambda} = \int_{\Omega}^{} I_{\lambda} cos(\theta) d\Omega   
 ```
 
 * Monochromatic upwelling (upward) hemispherical flux on a horizontal plane is the integration of the normal component of monochromatic intensity over the solid angle of the hemisphere.  
 
 ```math
-   dF_{\lambda}^{up} = \int_{2\pi}^{} I_{\lambda}^{up}(\overrightarrow{\Omega}) \overrightarrow{n} d\Omega   
-   dF_{\lambda}^{up} = \int_{0}^{2\pi}\int_{0}^{\pi/2} I_{\lambda}^{up}(\theta,\phi) cos(\theta) sin(\theta) d\theta d\phi  
+   F_{\lambda}^{up} = \int_{2\pi}^{} I_{\lambda}^{up}(\overrightarrow{\Omega}) \overrightarrow{n} d\Omega   
+   F_{\lambda}^{up} = \int_{0}^{2\pi}\int_{0}^{\pi/2} I_{\lambda}^{up}(\theta,\phi) cos(\theta) sin(\theta) d\theta d\phi  
                      = \int_{0}^{2\pi}\int_{0}^{1} I_{\lambda}^{up}(\theta,\phi) \mu d\mu d\phi   
 ```
    , where $`\mu = cos(\theta)`$  
@@ -80,14 +80,14 @@ numerically equal to the square of the radius
   - Radiative quantities can be spectrally integrated (e.g., in energy balance calculations: SW and LW).  
   - For example, the downwelling shortwave (SW) flux is  
 ```math
-   dF^{down} = \int_{0.1 \mu m}^{4.0 \mu m} F_{\lambda}^{down} d\lambda     
+   F^{down} = \int_{0.1 \mu m}^{4.0 \mu m} F_{\lambda}^{down} d\lambda     
 ```
 
 * Photosynthetically Active Radiation (PAR)  
   
   - designates the spectral range of solar light from 0.4 to 0.7 $`\mu`$m that photosynthetic organisms are able to use in the process of photosynthesis  
 ```math
-   dF_{PAR}^{down} = \int_{0.4 \mu m}^{0.7 \mu m} F_{\lambda}^{down} d\lambda     
+   F_{PAR}^{down} = \int_{0.4 \mu m}^{0.7 \mu m} F_{\lambda}^{down} d\lambda     
 ```
 
 $`  `$ 
