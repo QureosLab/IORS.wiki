@@ -39,6 +39,12 @@ numerically equal to the square of the radius
  \Omega  = \frac{\phi R_s^2}{D^2} = 6.76 \times 10^{-5}  
 ```
   
+ - Properties of intensity (or radiance)  
+    - In general, intensity is a function of the coordinates ($`\overrightarrow{r}`$), direction($`\overrightarrow{\Omega}`$), wavelength, and time.  
+    - Thus, it dependes on seven independent variables: three in space, two in angle, one in wavelength, and one in time.  
+    - Intensity, as a function of position and direction, gives a complete description of the electromagnetic field.   
+    - If intensity does not depend on the direction, the electromagnetic field is said to be **isotropic**.   
+    - If intensity does not depend on position the field is said to be **homogeneous**.    
 
 $`  `$ 
 $`a^2 + b^2 = c^2`$
