@@ -3,6 +3,7 @@
   * **Radiance** is defined as radiant energy in a given direction per unit time per 
 unit wavelength (or frequency) range per unit solid angle per unit area perpendicular to 
 the given direction.  
+   - 복사휘도  
 
 ```math
    dI_{\lambda} = \frac{dE_{\lambda}}{cos(\theta) \cdot d\Omega \cdot dt \cdot dA \cdot d\lambda}  
@@ -49,6 +50,7 @@ numerically equal to the square of the radius
 # Flux (or irradiance)  
 
 * **Flux** is defined as radiant energy in a given direction per unit time per unit wavelength (or frequency) range per unit area perpendicular to the given direction  
+  - 복사조도  
 
 ```math
    dF_{\lambda} = \frac{dE_{\lambda}}{dt \cdot dA \cdot d\lambda}  
@@ -89,6 +91,25 @@ numerically equal to the square of the radius
 ```math
    F_{PAR}^{down} = \int_{0.4 \mu m}^{0.7 \mu m} F_{\lambda}^{down} d\lambda     
 ```
+
+# The Beer-Bouguer-Lambert law  
+
+* **Extinction** and **emission** are two main types of the interactions between an electromagnetic radiation field and a medium (e.g., an atmosphere).   
+  - Extinction : 감쇄 (소산)  
+  - Emission : 방사  
+
+* **Extinction** is a process that decreases the radiant intensity, while **emission** increases it.  
+  - extinction = attenuation   
+
+* Radiation is emitted by all bodies that have a temperature above absolute zero (O K) (often referred to as thermal emission).  
+
+* Extinction is due to absorption and scattering.  
+  - Absorption is a process that removes the radiant energy from an electromagnetic field and transfers it to other forms of energy.  
+  - Scattering is a process that _does not_ remove energy from the radiation field, but may redirect it.  
+
+
+
+
 
 $`  `$ 
 $`a^2 + b^2 = c^2`$
