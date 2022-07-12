@@ -51,10 +51,12 @@ numerically equal to the square of the radius
 * **Flux** is defined as radiant energy in a given direction per unit time per unit wavelength (or frequency) range per unit area perpendicular to the given direction  
 
 ```math
-   dF_{\lambda} = \frac{dE_{\lambda}}{\cdot dt \cdot dA \cdot d\lambda}  
+   dF_{\lambda} = \frac{dE_{\lambda}}{dt \cdot dA \cdot d\lambda}  
 ```
 
 * The units of flux is $` J sec^{-1} m^{-2} \mu m^{-1} = W m^{-2} \mu m^{-1} `$  
+
+* Monochromatic flux is the integration of normal component of monochromatic intensity over a certain solid angle.  
 
 ```math
    dF_{\lambda} = \int_{\Omega}^{} I_{\lambda} cos(\theta) d\Omega   
