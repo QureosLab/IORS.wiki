@@ -62,7 +62,11 @@ numerically equal to the square of the radius
    dF_{\lambda} = \int_{\Omega}^{} I_{\lambda} cos(\theta) d\Omega   
 ```
 
+* Monochromatic upwelling (upward) hemispherical flux on a horizontal plane is the integration of the normal component of monochromatic intensity over the solid angle of the hemisphere.  
 
+```math
+   dF_{\lambda}^{up} = \int_{2\pi}^{} I_{\lambda}^{up}(\overrightarrow{\Omega}) \overrightarrow{n} d\Omega   
+```
 
 $`  `$ 
 $`a^2 + b^2 = c^2`$
