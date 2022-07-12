@@ -104,8 +104,8 @@ numerically equal to the square of the radius
 * Radiation is emitted by all bodies that have a temperature above absolute zero (O K) (often referred to as thermal emission).  
 
 * Extinction is due to absorption and scattering.  
-  - Absorption is a process that removes the radiant energy from an electromagnetic field and transfers it to other forms of energy.  
-  - Scattering is a process that _does not_ remove energy from the radiation field, but may redirect it.  
+  - **Absorption** is a process that removes the radiant energy from an electromagnetic field and transfers it to other forms of energy.  
+  - **Scattering** is a process that **_does not_** remove energy from the radiation field, but may redirect it.  
 
 
 
