@@ -9,5 +9,5 @@
   - Satellite orbital period(주기) is proportional to satellite altitude.  
  
 ```math  
-   a = 2  
+   T = 2\pi \sqrt{\frac{r^3}{\mu}}
 ```
