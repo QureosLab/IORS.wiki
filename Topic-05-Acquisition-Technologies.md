@@ -12,4 +12,9 @@
    T = 2\pi \sqrt{\frac{r^3}{\mu}}
 ```
 , where  
-    $`~~~~~~~~~~`$ $`T`$ : orbital period (time for  1 cycle)  
+$`~~~~~~~~~~`$ $`T`$ : orbital period (time for  1 cycle)  
+$`~~~~~~~~~~`$ $`r`$ : semi-major axis  = $`a + r_e`$  
+$`~~~~~~~~~~`$ $`a`$ : satellite altitude  
+$`~~~~~~~~~~`$ $`T`$ : orbital period (time for  1 cycle)  
+$`~~~~~~~~~~`$ $`r_e`$ : radius of the earth (6,380 km)  
+$`~~~~~~~~~~`$ $`\mu`$ : Earth's gravitational constant ($`3.986 \times 10^{14}~m^3s^{-2}`$  
