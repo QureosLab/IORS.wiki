@@ -12,4 +12,4 @@
    T = 2\pi \sqrt{\frac{r^3}{\mu}}
 ```
 , where  
-      $`T`$ : orbital period (time for  1 cycle)  
+    $~~~~~`$ $`T`$ : orbital period (time for  1 cycle)  
