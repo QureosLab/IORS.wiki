@@ -17,7 +17,8 @@ $`~~~~~~~~~~`$ $`a`$ : satellite altitude
 $`~~~~~~~~~~`$ $`r_e`$ : radius of the earth (6,380 km)  
 $`~~~~~~~~~~`$ $`\mu`$ : Earth's gravitational constant ($`3.986 \times 10^{14}~m^3s^{-2}`$)  
 
- 
+  
+
 - Elements of elliptical orbit  
   [[https://user-images.githubusercontent.com/108613686/179517298-e71ed99a-7e58-4322-8eb6-bc67e343bab1.png |width= 400px]]  
 
@@ -33,5 +34,12 @@ $`~~~~~~~~~~`$ $`\mu`$ : Earth's gravitational constant ($`3.986 \times 10^{14}~
     - closest point to Earth  
   - Ascending/Descending node  
     - equitorial crossings 
+
+
+- Ground track  
+[[https://user-images.githubusercontent.com/108613686/179519450-4253bd22-f3ed-4429-bc6c-0f3114f5c40a.png | width = 300 px]]  
+(Martin, 2014, An introduction to Ocean Remote Sensing, Cambridge Univ. Press)  
+
+
 
 
