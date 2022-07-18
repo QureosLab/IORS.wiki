@@ -8,7 +8,7 @@
 - Kepler's laws of planetary motion  
   - Satellite orbital period(주기) is proportional to satellite altitude.  
 
-[[https://user-images.githubusercontent.com/108613686/179513268-85868781-ba9f-4404-b662-93aa31c44c3d.png |width=300px]]  
+ [[https://user-images.githubusercontent.com/108613686/179513268-85868781-ba9f-4404-b662-93aa31c44c3d.png |width=300px]]  $`T = 2\pi \sqrt{\frac{r^3}{\mu}}`$
  
 ```math  
    T = 2\pi \sqrt{\frac{r^3}{\mu}}
