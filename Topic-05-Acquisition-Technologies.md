@@ -62,6 +62,9 @@ $`~~~~~~~~~~`$ $`\mu`$ : Earth's gravitational constant ($`3.986 \times 10^{14}~
   [[https://user-images.githubusercontent.com/108613686/179526998-33beb73a-801b-4a00-b971-96085778062c.png |width=550px]]  
 
 
+- Video illustration  
+  - [Orbit simulations](https://www.youtube.com/watch?v=PZAkiXNJIqc)  
+
 - Groundtracks of Topex Poseidon Altimetric satellite  
   [[https://user-images.githubusercontent.com/108613686/179523249-2bcdac0e-1be3-4f5f-be45-a1976c6483d3.png |width=550px]]  
   - Ground track for a single orbit and ground track pattern traced out in one day for the prograde orbit with 66 degree inclination.  
