@@ -37,7 +37,7 @@ $`~~~~~~~~~~`$ $`\mu`$ : Earth's gravitational constant ($`3.986 \times 10^{14}~
 
 
 - Ground track  
- [[https://user-images.githubusercontent.com/108613686/179519450-4253bd22-f3ed-4429-bc6c-0f3114f5c40a.png |width = 450px]]  
+ [[https://user-images.githubusercontent.com/108613686/179519450-4253bd22-f3ed-4429-bc6c-0f3114f5c40a.png |width = 550px]]  
 (Martin, 2014, An introduction to Ocean Remote Sensing, Cambridge Univ. Press)  
 
 
