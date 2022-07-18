@@ -41,6 +41,7 @@ $`~~~~~~~~~~`$ $`\mu`$ : Earth's gravitational constant ($`3.986 \times 10^{14}~
 (Martin, 2014, An introduction to Ocean Remote Sensing, Cambridge Univ. Press)  
 
 - Orbits in 3D-track on earth surface  
+   [[https://user-images.githubusercontent.com/108613686/179520954-bb0fbe2a-a054-4523-a9ea-62be347a025e.png|width=400px]]  
   - The point where the position vector from the Earth's center cuts the Earth surface is called the **sub-satellite point**.   
   - The trace of the sub-satellite point is called **ground track**.  
   - During one orbital revolution the ground track makes a sort of **sinesoid**.  
