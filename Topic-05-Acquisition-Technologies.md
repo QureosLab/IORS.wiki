@@ -7,6 +7,8 @@
 # Satellite orbits  
 - Kepler's laws of planetary motion  
   - Satellite orbital period(주기) is proportional to satellite altitude.  
+
+[[https://user-images.githubusercontent.com/108613686/179513268-85868781-ba9f-4404-b662-93aa31c44c3d.png |width=600px]]  
  
 ```math  
    T = 2\pi \sqrt{\frac{r^3}{\mu}}
@@ -17,4 +19,6 @@ $`~~~~~~~~~~`$ $`r`$ : semi-major axis  = $`a + r_e`$
 $`~~~~~~~~~~`$ $`a`$ : satellite altitude  
 $`~~~~~~~~~~`$ $`T`$ : orbital period (time for  1 cycle)  
 $`~~~~~~~~~~`$ $`r_e`$ : radius of the earth (6,380 km)  
-$`~~~~~~~~~~`$ $`\mu`$ : Earth's gravitational constant ($`3.986 \times 10^{14}~m^3s^{-2}`$  
+$`~~~~~~~~~~`$ $`\mu`$ : Earth's gravitational constant ($`3.986 \times 10^{14}~m^3s^{-2}`$)  
+
+ 
