@@ -14,7 +14,6 @@
 $`~~~~~~~~~~`$ $`T`$ : orbital period (time for  1 cycle)  
 $`~~~~~~~~~~`$ $`r`$ : semi-major axis  = $`a + r_e`$  
 $`~~~~~~~~~~`$ $`a`$ : satellite altitude  
-$`~~~~~~~~~~`$ $`T`$ : orbital period (time for  1 cycle)  
 $`~~~~~~~~~~`$ $`r_e`$ : radius of the earth (6,380 km)  
 $`~~~~~~~~~~`$ $`\mu`$ : Earth's gravitational constant ($`3.986 \times 10^{14}~m^3s^{-2}`$)  
 
@@ -22,5 +21,17 @@ $`~~~~~~~~~~`$ $`\mu`$ : Earth's gravitational constant ($`3.986 \times 10^{14}~
 - Elements of elliptical orbit  
   [[https://user-images.githubusercontent.com/108613686/179517298-e71ed99a-7e58-4322-8eb6-bc67e343bab1.png |width= 400px]]  
 
-  - $``$ semi-major axis  
-  - 
+  - $`a`$ : semi-major axis  
+  - $`i`$ : inclination = orbital elevation angle  
+  - $`\Omega`$ : longitude  
+  - $`\omega`$ : argument of perigee  
+  - $`a\nu`$ : true anomaly  
+  - $`e`$ : eccentricity (이심률)  
+  - Apogee (원지점)  
+    - furthest point from Earth  
+  - Perigee (근지점)   
+    - closest point to Earth  
+  - Ascending/Descending node  
+    - equitorial crossings 
+
+
