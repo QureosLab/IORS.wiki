@@ -8,6 +8,6 @@
 - Kepler's laws of planetary motion  
   - Satellite orbital period(주기) is proportional to satellite altitude.  
  
-'''math  
+```math  
    a = 2  
-'''
+```
