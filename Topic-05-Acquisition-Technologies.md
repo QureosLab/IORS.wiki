@@ -47,6 +47,6 @@ $`~~~~~~~~~~`$ $`\mu`$ : Earth's gravitational constant ($`3.986 \times 10^{14}~
   - During one orbital revolution the ground track makes a sort of **sinesoid**.  
   - The maximum latitude is equal to the inclination (or $`180\degree - i`$)  
   - In the next revolution this pattern is shifted _westward_ by $`\Delta\lambda = 15\degree \times T`$ (in hours)  
-  - For low Earth orbits: $``\Delta\lambda = 23\degree$  
+  - For low Earth orbits: $`\Delta\lambda = 23\degree`$  
   - When the sub-satellite point is withtin a **visibility circle** of a ground station, it can be **seen** (and tracked) from the station.   
 
