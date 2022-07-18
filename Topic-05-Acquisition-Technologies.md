@@ -54,6 +54,12 @@ $`~~~~~~~~~~`$ $`\mu`$ : Earth's gravitational constant ($`3.986 \times 10^{14}~
 [[https://user-images.githubusercontent.com/108613686/179522187-75d8f0f7-744e-49d3-8c06-c38fa6d3db3d.png |width = 520px]]  
   - Geosynchronous orbit : 35,800 km above equator, $`i \neq 0 \degree`$    
   - Geostationary orbit : $`i = 0 \degree`$   
+   - almost full hemisphere observation  
+  - Sun synchronous orbit (태양동기궤도) :
+   - crosses a given latitude at the same local time each day  
+   - almost same solar illumination of each scene  
+  [[https://user-images.githubusercontent.com/108613686/179526998-33beb73a-801b-4a00-b971-96085778062c.png |width=550px]]  
+
 
 - Groundtracks of Topex Poseidon Altimetric satellite  
   [[https://user-images.githubusercontent.com/108613686/179523249-2bcdac0e-1be3-4f5f-be45-a1976c6483d3.png |width=550px]]  
@@ -64,6 +70,6 @@ $`~~~~~~~~~~`$ $`\mu`$ : Earth's gravitational constant ($`3.986 \times 10^{14}~
   [[https://user-images.githubusercontent.com/108613686/179523778-67765c8b-c697-4e41-aeae-0abdc8e658a6.png |width = 450px]]  
 
 - Groundtrack of Landsat-8  
-  [[https://user-images.githubusercontent.com/108613686/179524534-98c1e24a-e94a-4e42-8b25-9a8219f5ea7d.png |width = 400 px]]  
+  [[https://user-images.githubusercontent.com/108613686/179524534-98c1e24a-e94a-4e42-8b25-9a8219f5ea7d.png |width = 400px]]  
 
 
