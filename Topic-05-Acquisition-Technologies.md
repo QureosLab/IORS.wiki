@@ -55,4 +55,13 @@ $`~~~~~~~~~~`$ $`\mu`$ : Earth's gravitational constant ($`3.986 \times 10^{14}~
   - Geosynchronous orbit : 35,800 km above equator, $`i \neq 0 \degree`$    
   - Geostationary orbit : $`i = 0 \degree`$   
 
+- Groundtracks of Topex Poseidon Altimetric satellite  
+  [[https://user-images.githubusercontent.com/108613686/179523249-2bcdac0e-1be3-4f5f-be45-a1976c6483d3.png |width=550px]]  
+  - Ground track for a single orbit and ground track pattern traced out in one day for the prograde orbit with 66 degree inclination.  
+  - Repeat orbit  
+
+- Landsat orbit  
+  [[https://user-images.githubusercontent.com/108613686/179523778-67765c8b-c697-4e41-aeae-0abdc8e658a6.png |width = 550px]]  
+
+
 
