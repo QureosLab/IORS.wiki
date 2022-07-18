@@ -64,6 +64,7 @@ $`~~~~~~~~~~`$ $`\mu`$ : Earth's gravitational constant ($`3.986 \times 10^{14}~
 
 - Video illustration  
   - [Orbit simulations](https://www.youtube.com/watch?v=PZAkiXNJIqc)  
+  - [Sun synchronous orbit simulation](https://www.youtube.com/watch?v=ylvgxNF3C0c)  
 
 - Groundtracks of Topex Poseidon Altimetric satellite  
   [[https://user-images.githubusercontent.com/108613686/179523249-2bcdac0e-1be3-4f5f-be45-a1976c6483d3.png |width=550px]]  
