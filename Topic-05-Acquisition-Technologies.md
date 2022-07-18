@@ -68,7 +68,7 @@ $`~~~~~~~~~~`$ $`\mu`$ : Earth's gravitational constant ($`3.986 \times 10^{14}~
   - Repeat orbit  
 
 - Landsat orbit  
-  [[https://user-images.githubusercontent.com/108613686/179523778-67765c8b-c697-4e41-aeae-0abdc8e658a6.png |width = 450px]]  
+  [[https://user-images.githubusercontent.com/108613686/179523778-67765c8b-c697-4e41-aeae-0abdc8e658a6.png |width = 350px]]  
 
 - Groundtrack of Landsat-8  
   [[https://user-images.githubusercontent.com/108613686/179524534-98c1e24a-e94a-4e42-8b25-9a8219f5ea7d.png |width = 400px]]  
