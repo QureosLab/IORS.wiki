@@ -50,3 +50,9 @@ $`~~~~~~~~~~`$ $`\mu`$ : Earth's gravitational constant ($`3.986 \times 10^{14}~
   - For low Earth orbits: $`\Delta\lambda = 23\degree`$  
   - When the sub-satellite point is withtin a **visibility circle** of a ground station, it can be **seen** (and tracked) from the station.   
 
+- Major satellite orbits  
+[[https://user-images.githubusercontent.com/108613686/179522187-75d8f0f7-744e-49d3-8c06-c38fa6d3db3d.png |width = 400px]]  
+  - Geosynchronous orbit : 35,800 km above equator, $`i \neq 0 \degree`$    
+  - Geostationary orbit : $`i = 0 \degree`$   
+
+
