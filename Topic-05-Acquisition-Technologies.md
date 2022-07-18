@@ -40,6 +40,10 @@ $`~~~~~~~~~~`$ $`\mu`$ : Earth's gravitational constant ($`3.986 \times 10^{14}~
  [[https://user-images.githubusercontent.com/108613686/179519450-4253bd22-f3ed-4429-bc6c-0f3114f5c40a.png |width = 550px]]  
 (Martin, 2014, An introduction to Ocean Remote Sensing, Cambridge Univ. Press)  
 
-
+- Orbits in 3D-track on earth surface  
+  - The point where the position vector from the Earth's center cuts the Earth surface is called the **sub-satellite point**.   
+  - The trace of the sub-satellite point is called **ground track**.  
+  - During one orbital revolution the ground track makes a sort of **sinesoid**.  
+  - The maximum latitude is equal to the inclination (or $`180\degree - i`$)  
 
 
