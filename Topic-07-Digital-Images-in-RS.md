@@ -1,6 +1,6 @@
 # Digital image terminologies  
 
-  [[https://user-images.githubusercontent.com/108613686/179666651-cb114c6b-490a-4a41-81f6-d441b7cf4065.png|width = 600px]] 
+  [[https://user-images.githubusercontent.com/108613686/179666651-cb114c6b-490a-4a41-81f6-d441b7cf4065.png|width = 550px]] 
 
 - Digital RS data are stored as a matrix (array) of digital numbers, whereby each pixel has a location value (row i and column j) in the matrix and a brightness value (BV) for each of the individual spectral bands (k) goes to $`BV_{i, j, k}`$  
 - Pixel : each cell in a regular grid  
@@ -69,6 +69,11 @@
     1. Radiance range-bits/pixel  
     2. Signal to noise ratio (S/N) of the detector. The ratio of the level of the signal carrying real information to that carrying spurious information as a result of defects in the system.  
 
+  [[https://user-images.githubusercontent.com/108613686/179767733-ae197843-f9c2-4cf0-8136-937934630758.png|width=650px]]  
+  - The finer the radiometric resolution of a sensor, the more sensitive it is to detecting small differences in reflected or emitted energy.  
+
+
+[(Source: Slideplayer.com)](https://slideplayer.com/slide/4802059/)  
 
 
 # Examples  
