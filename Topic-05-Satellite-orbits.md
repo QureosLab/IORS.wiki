@@ -82,7 +82,7 @@ $`~~~~~~~~~~`$ $`\mu`$ : Earth's gravitational constant ($`3.986 \times 10^{14}~
   [[https://user-images.githubusercontent.com/108613686/179660716-ff34770c-da00-41d9-95ba-046528d5a8a8.png|width = 600px]]  
 
 - Landsat 1-3  
-  [[https://user-images.githubusercontent.com/108613686/179664439-c35c9663-3995-4d54-b640-4627ba257020.png|width = 500px]]  
+  [[https://user-images.githubusercontent.com/108613686/179664439-c35c9663-3995-4d54-b640-4627ba257020.png|width = 600px]]  
   - Sun-synchronous, circular orbit  
   - Nominal altitude: 919 km  
   - Orbital inclination: 99º (nearly polar; crosses equator at 9 degree)  
@@ -91,4 +91,4 @@ $`~~~~~~~~~~`$ $`\mu`$ : Earth's gravitational constant ($`3.986 \times 10^{14}~
   - Orbit 15 is displaced from orbit 1 at equator by 159 km → 18 days later, orbit 252 falls directly over orbit 1 → ~ 26 km of overlap between successive orbits  
   - Path & Row World Reference System (WRS) → 57,784 scenes each 185 km wide and 170km long  
 
-
+[source: Slideplayer.com](https://slideplayer.com/slide/12268273/)  
