@@ -27,11 +27,13 @@
 
 # Sensors  
 [[https://user-images.githubusercontent.com/108613686/179657686-7187f480-b069-40e3-a44f-509182b027e9.png|width = 550px]]  
-- Passive sensors  
+[source: NASA](https://gpm.nasa.gov/education/images/active-and-passive-remote-sensing-diagram)
+[[https://user-images.githubusercontent.com/108613686/179657872-b17b6f74-e150-4b0b-b4b4-bb0de125c3a1.png|width = 550px]]  
 
+- Passive sensors  
+  - 
 - Active sensors  
 
-[NASA] (https://gpm.nasa.gov/education/images/active-and-passive-remote-sensing-diagram)
 
 
 
