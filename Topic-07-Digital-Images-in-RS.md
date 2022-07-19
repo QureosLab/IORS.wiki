@@ -20,11 +20,14 @@
   - If airborne cameras use black/white film or satellite sensors use a single band, it produces panchromatic image (gray scale image)  
 
 - Color composite  
-  [[https://user-images.githubusercontent.com/108613686/179764694-f76bf408-d294-420b-af58-d69187e5c36f.png |width=300px]]  
+  [[https://user-images.githubusercontent.com/108613686/179764694-f76bf408-d294-420b-af58-d69187e5c36f.png |width=250px]]  
   - Many colors are formed by combining color primaries in various proportions  
   - Same principles apply to producing color images taken from airborne cameras or satellite sensors  
 
-
+- Greyscale vs. RGB 
+  - Greyscale is typically used to display a single band  
+  - RGB (“Red”, “Green”, “Blue”) images can display 3 bands, corresponding to the red, green and blue phosphors on a monitor.
+  [[https://user-images.githubusercontent.com/108613686/179765456-4294fa40-1ebe-4b87-ab74-6f33d621a322.png|width = 600px]] 
 
 
 
