@@ -7,7 +7,7 @@
 
 
 - Whiskbroom  
-  [[https://user-images.githubusercontent.com/108613686/179659931-d745a41e-1ebb-43ba-8067-1d3144decbcb.png|width = 250px]]  
+  [[https://user-images.githubusercontent.com/108613686/179659931-d745a41e-1ebb-43ba-8067-1d3144decbcb.png|width = 350px]]  
   - Utilizes a mirror that sweeps in a direction perpendicular to the flight path  
   - As mirror sweeps across the path, EMR directed via the optics into a series of mirrors and prisms  
   - EMR split into its various wavelengths and focused onto detectors  
