@@ -41,11 +41,12 @@
 
 
 # Scanning vs. Imaging  
+
 - Scanning System  
   - System that senses a scene point by point (e.g., small areas within the scene) along successive lines over a finite time  
   - Involves movement of either the entire sensor or of one or more of its components  
 - Non-Scanning System (~ Framing system)  
- - Sensors that either don’t sweep (e.g., laser) or that produce an image instantaneously (e.g., camera, eye, TV) 
+  - Sensors that either don’t sweep (e.g., laser) or that produce an image instantaneously (e.g., camera, eye, TV) 
 
 - Imaging  
     - System that measures the intensity of radiation as a function of position on the Earth’s surface so that a 2D-image of radiation intensity can be generated (e.g., cameras, scanners)  
