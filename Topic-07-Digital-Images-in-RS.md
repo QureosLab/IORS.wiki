@@ -59,6 +59,7 @@
   - A band is a region of the EMR to which a set of detectors are sensitive.   
   - Multi-spectral sensors have a few, wide bands(several spectral bands)  
   - Hyper-spectral sensors have a lot of narrow bands (hundreds of spectral bands)  
+  [[https://user-images.githubusercontent.com/108613686/179766600-2c1b9a43-8bec-4f4f-9c5b-41714dfae3ee.png |width=700px]]  
 
 
 - Radiometric resolution  
