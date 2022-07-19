@@ -22,7 +22,10 @@
   - Each CCD aimed at a specific point on the ground with the neighboring CCD viewing the neighboring ground location  
   - Entire line of image data (line of pixels) acquired simultaneously  
 
- [[https://user-images.githubusercontent.com/108613686/179640932-12af87f2-56b9-4db9-b214-418dd5db8937.png|width = 250px]] [[https://user-images.githubusercontent.com/108613686/179641065-9f3bdb3d-0333-4d92-8716-81883fdab704.png|width = 250px]]
+ [[https://user-images.githubusercontent.com/108613686/179640932-12af87f2-56b9-4db9-b214-418dd5db8937.png|width = 250px]] [[https://user-images.githubusercontent.com/108613686/179641065-9f3bdb3d-0333-4d92-8716-81883fdab704.png|width = 300px]]  
+
+
+
 
 
 
