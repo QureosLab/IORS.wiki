@@ -82,6 +82,7 @@ $`~~~~~~~~~~`$ $`\mu`$ : Earth's gravitational constant ($`3.986 \times 10^{14}~
   [[https://user-images.githubusercontent.com/108613686/179660716-ff34770c-da00-41d9-95ba-046528d5a8a8.png|width = 600px]]  
 
 - Landsat 1-3  
+  [[https://user-images.githubusercontent.com/108613686/179664439-c35c9663-3995-4d54-b640-4627ba257020.png|width = 500px]]  
   - Sun-synchronous, circular orbit  
   - Nominal altitude: 919 km  
   - Orbital inclination: 99º (nearly polar; crosses equator at 9 degree)  
