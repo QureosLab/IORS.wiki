@@ -11,6 +11,13 @@
   - i and j for a pixel are the same in all bands  
   - a pixel’s BV may vary from band to band  
 
+# Representing Colors  
+- True, false, and panchromatic (monochromatic) images  
+  [[https://user-images.githubusercontent.com/108613686/179762977-65730134-f36b-4c24-a76d-d3d46d1e41fa.png| width=550px]]  
+
+
+
+
 
 # 4 types of image resolutions  
 - Spatial resolution  
