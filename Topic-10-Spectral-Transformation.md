@@ -3,6 +3,9 @@
 - Original image  
 [[https://user-images.githubusercontent.com/108613686/179773763-f7b6835d-73cb-4f3f-b0c8-a0b985f583b8.png| width = 200px]]  
 
+- Red, green, and blue  
+[[https://user-images.githubusercontent.com/108613686/179775591-93ab84b0-7713-40c7-a4db-f59f4d4b5928.png|width=200px]] [[https://user-images.githubusercontent.com/108613686/179775610-08dc6a64-1c1d-4e67-b7a1-87109e1e9a66.png|width=200px]] [[https://user-images.githubusercontent.com/108613686/179775629-493e7916-f82c-4c8a-8496-56ade4255717.png|width=200px]]  
+
 - PC1, PC2, and PC3  
 [[https://user-images.githubusercontent.com/108613686/179773786-976f7c8a-065c-4e8e-a455-c3142a57d3df.png|width = 200px]] [[https://user-images.githubusercontent.com/108613686/179773810-60b6e4d0-3f25-4a7c-8b42-d59c6f0e6884.png|width = 200px]] [[https://user-images.githubusercontent.com/108613686/179773829-1a995c77-d820-48f0-b4db-d97c98b4350f.png|width = 200px]]  
 
