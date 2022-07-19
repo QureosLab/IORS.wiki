@@ -1,3 +1,10 @@
+# Digital image terminologies  
+
+  [[https://user-images.githubusercontent.com/108613686/179666651-cb114c6b-490a-4a41-81f6-d441b7cf4065.png|width = 600px]] 
+
+- Digital RS data are stored as a matrix (array) of digital numbers, whereby each pixel has a location value (row i and column j) in the matrix and a brightness value (BV) for each of the individual spectral bands (k) goes to $`BV_{i, j, k}`$  
+
+
 # 4 types of image resolutions  
 - Spatial resolution  
 - Temporal resolution  
