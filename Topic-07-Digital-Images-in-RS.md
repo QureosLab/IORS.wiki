@@ -15,6 +15,15 @@
 - True, false, and panchromatic (monochromatic) images  
   [[https://user-images.githubusercontent.com/108613686/179762977-65730134-f36b-4c24-a76d-d3d46d1e41fa.png| width=550px]]  
 
+- Panchromatic images  
+  [[https://user-images.githubusercontent.com/108613686/179764392-98d39eaa-a052-4670-897c-f55d0e1c5d96.png |width=550px]]  
+  - If airborne cameras use black/white film or satellite sensors use a single band, it produces panchromatic image (gray scale image)  
+
+- Color composite  
+  [[https://user-images.githubusercontent.com/108613686/179764694-f76bf408-d294-420b-af58-d69187e5c36f.png |width=300px]]  
+  - Many colors are formed by combining color primaries in various proportions  
+  - Same principles apply to producing color images taken from airborne cameras or satellite sensors  
+
 
 
 
@@ -32,8 +41,24 @@
 
 - Temporal resolution  
   [[https://user-images.githubusercontent.com/108613686/179760761-010b25c2-6cac-4aae-9208-f13dbd1ee25a.png|width=700px]]  
+  - How frequent a given location on the earth surface can be imaged by imaging system.  
+  - For satellite image, it can be regular (satellites are orbiting the earth in regular time interval)  
+  - Revisit period or revisit time (time taken for a satellite to come back to the initial poisition)  
+
 - Spectral resolution  
+  - The number, wavelength position and width of spectral bands a sensor has  
+  - A band is a region of the EMR to which a set of detectors are sensitive.   
+  - Multi-spectral sensors have a few, wide bands(several spectral bands)  
+  - Hyper-spectral sensors have a lot of narrow bands (hundreds of spectral bands)  
+
+
 - Radiometric resolution  
+  - The radiometric resolution of an imaging system describes its ability to discriminate very slight differences in energy (intensity level)  
+  - It depends on:  
+    1. Radiance range-bits/pixel  
+    2. Signal to noise ratio (S/N) of the detector. The ratio of the level of the signal carrying real information to that carrying spurious information as a result of defects in the system.  
+
+
 
 # Examples  
 
