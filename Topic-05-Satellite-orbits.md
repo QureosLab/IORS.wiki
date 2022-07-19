@@ -78,5 +78,5 @@ $`~~~~~~~~~~`$ $`\mu`$ : Earth's gravitational constant ($`3.986 \times 10^{14}~
   [[https://user-images.githubusercontent.com/108613686/179524534-98c1e24a-e94a-4e42-8b25-9a8219f5ea7d.png |width = 400px]]  
 
 # Examples : GOES satellite (geostationary)  
-  [[https://user-images.githubusercontent.com/108613686/179660716-ff34770c-da00-41d9-95ba-046528d5a8a8.png|width = 450px]]  
+  [[https://user-images.githubusercontent.com/108613686/179660716-ff34770c-da00-41d9-95ba-046528d5a8a8.png|width = 600px]]  
 
