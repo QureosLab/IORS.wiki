@@ -4,6 +4,14 @@
 - Airborne (aircraft, drone, kite, etc)  
 - Space-borne (satellite, space station, etc)  
 
+# Types of satellite  
+- By weight  
+  - Large satellite (> 1000 kg), medium-sized satellite (> 500 kg), micro-satellite (> 10 kg), nano-satellite (> 1kg), small satellite  
+- By sensors  
+  - Optical (visible light, passive), radar (microwave, active), gravity, microwave (microwave, passive), infrared (passive)  
+- By usage  
+  - earth observation (EO), communication, GPS, AIS, outer space observation  
+
 # Satellite orbits  
 - Kepler's laws of planetary motion  
   - Satellite orbital period(주기) is proportional to satellite altitude.  
