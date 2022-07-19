@@ -41,7 +41,6 @@
 
 
 # Scanning vs. Imaging  
-
 - Scanning System  
   - System that senses a scene point by point (e.g., small areas within the scene) along successive lines over a finite time  
   - Involves movement of either the entire sensor or of one or more of its components  
