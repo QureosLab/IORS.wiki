@@ -7,12 +7,22 @@
 
 
 - Whiskbroom  
-[[https://user-images.githubusercontent.com/108613686/179640605-7bd03fe2-dc33-4a0d-be3d-b7ae84e43314.png|width = 500px]]  
+ [[https://user-images.githubusercontent.com/108613686/179640605-7bd03fe2-dc33-4a0d-be3d-b7ae84e43314.png|width = 450px]]  
   - Utilizes a mirror that sweeps in a direction perpendicular to the flight path  
   - As mirror sweeps across the path, EMR directed via the optics into a series of mirrors and prisms  
   - EMR split into its various wavelengths and focused onto detectors  
   - Detectors measure EMR from point on ground, storing the value as a digital number   
   - Image built of multiple rows of discrete ground segments called “pixels” through the forward motion of the platform  
+
+  [[https://user-images.githubusercontent.com/108613686/179640731-4168199e-7557-4e2e-aad5-487734008cd6.png|width = 450px]]  
+
+- Pushbroom  
+  [[https://user-images.githubusercontent.com/108613686/179640772-866a1098-0874-43fb-84ce-0569a8c6f0a9.png|width=450px]]  
+  - Uses a one-dimensional array of charged couple devices aligned in a direction perpendicular to the flight direction  
+  - Each CCD aimed at a specific point on the ground with the neighboring CCD viewing the neighboring ground location  
+  - Entire line of image data (line of pixels) acquired simultaneously  
+
+ [[https://user-images.githubusercontent.com/108613686/179640932-12af87f2-56b9-4db9-b214-418dd5db8937.png|width = 300px]]  
 
 
 
