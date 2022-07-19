@@ -26,9 +26,15 @@
 
 - Greyscale vs. RGB 
   - Greyscale is typically used to display a single band  
-  - RGB (“Red”, “Green”, “Blue”) images can display 3 bands, corresponding to the red, green and blue phosphors on a monitor.
+  - RGB (“Red”, “Green”, “Blue”) images can display 3 bands, corresponding to the red, green and blue phosphors on a monitor.  
   [[https://user-images.githubusercontent.com/108613686/179765456-4294fa40-1ebe-4b87-ab74-6f33d621a322.png|width = 600px]] 
 
+- True color and false color images  
+  - True color image- the color of the image is the same as the color of the object imaged.  
+  - A false color image is one in which the R,G, and B values do not correspond to the true colors of red, green and blue. The most commonly seen false-color images display the very-near infrared as red, red as green, and green as blue.  
+  - For instance, different types of vegetation might appear as blue, red, green or yellow. Intuitively, vegetation would appear green.  
+  - Vegetation appear red in this color composite.    
+  [[https://user-images.githubusercontent.com/108613686/179766122-09af29ae-c29e-49ff-971d-0949b1a17658.png|width = 400px]]  
 
 
 # 4 types of image resolutions  
