@@ -20,7 +20,10 @@
 - Spectral resolution  
 - Radiometric resolution  
 
-# Spatial resolution  
+# Examples  
+
+![image](https://user-images.githubusercontent.com/108613686/179761395-90ac8425-fbcd-4e59-bbef-2c2c5323d183.png)
+
 
 
 
