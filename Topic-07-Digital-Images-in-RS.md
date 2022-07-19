@@ -4,8 +4,8 @@
 
 - Digital RS data are stored as a matrix (array) of digital numbers, whereby each pixel has a location value (row i and column j) in the matrix and a brightness value (BV) for each of the individual spectral bands (k) goes to $`BV_{i, j, k}`$  
 - Pixel : each cell in a regular grid  
-- Columns and Rows are sometimes called as Samples and Lines.    
-
+- Columns and Rows (행렬) are sometimes called as Samples and Lines.    
+- Digital Number (DN)  
   [[https://user-images.githubusercontent.com/108613686/179667330-d120a3ec-b366-4453-8520-a89da29ed4ba.png|width = 450px]]  
 - n spectral bands are registered to one another  
   - i and j for a pixel are the same in all bands  
@@ -15,11 +15,11 @@
 - True, false, and panchromatic (monochromatic) images  
   [[https://user-images.githubusercontent.com/108613686/179762977-65730134-f36b-4c24-a76d-d3d46d1e41fa.png| width=550px]]  
 
-- Panchromatic images  
+- Panchromatic images (전정색)   
   [[https://user-images.githubusercontent.com/108613686/179764392-98d39eaa-a052-4670-897c-f55d0e1c5d96.png |width=550px]]  
   - If airborne cameras use black/white film or satellite sensors use a single band, it produces panchromatic image (gray scale image)  
 
-- Color composite  
+- Color composite (색합성)  
   [[https://user-images.githubusercontent.com/108613686/179764694-f76bf408-d294-420b-af58-d69187e5c36f.png |width=250px]]  
   - Many colors are formed by combining color primaries in various proportions  
   - Same principles apply to producing color images taken from airborne cameras or satellite sensors  
@@ -29,7 +29,7 @@
   - RGB (“Red”, “Green”, “Blue”) images can display 3 bands, corresponding to the red, green and blue phosphors on a monitor.  
   [[https://user-images.githubusercontent.com/108613686/179765456-4294fa40-1ebe-4b87-ab74-6f33d621a322.png|width = 600px]] 
 
-- True color and false color images  
+- True color (천연색) and false color (위색) images  
   - True color image- the color of the image is the same as the color of the object imaged.  
   - A false color image is one in which the R,G, and B values do not correspond to the true colors of red, green and blue. The most commonly seen false-color images display the very-near infrared as red, red as green, and green as blue.  
   - For instance, different types of vegetation might appear as blue, red, green or yellow. Intuitively, vegetation would appear green.  
@@ -38,7 +38,7 @@
 
 
 # 4 types of image resolutions  
-- Spatial resolution  
+- Spatial resolution (공간해상도)  
   [[https://user-images.githubusercontent.com/108613686/179665557-6c1719ea-7a4c-4e93-b95d-ca56e4d97043.png|width=700px]]  
   - Spatial: pixel size; The size of the smallest possible feature that can be detected.   
   - In a digital image, the resolution is limited by the pixel size, i.e. the smallest resolvable object cannot be smaller than the pixel size.  
@@ -48,13 +48,13 @@
   - The image resolution and pixel size are not equivalent.  
   [[https://user-images.githubusercontent.com/108613686/179762217-42033ce5-a885-4a88-805a-ff9c50dee45c.png| width=600px]] 
 
-- Temporal resolution  
+- Temporal resolution (시간해상도)   
   [[https://user-images.githubusercontent.com/108613686/179760761-010b25c2-6cac-4aae-9208-f13dbd1ee25a.png|width=700px]]  
   - How frequent a given location on the earth surface can be imaged by imaging system.  
   - For satellite image, it can be regular (satellites are orbiting the earth in regular time interval)  
   - Revisit period or revisit time (time taken for a satellite to come back to the initial poisition)  
 
-- Spectral resolution  
+- Spectral resolution (분광해상도)   
   - The number, wavelength position and width of spectral bands a sensor has  
   - A band is a region of the EMR to which a set of detectors are sensitive.   
   - Multi-spectral sensors have a few, wide bands(several spectral bands)  
@@ -62,8 +62,12 @@
   [[https://user-images.githubusercontent.com/108613686/179766600-2c1b9a43-8bec-4f4f-9c5b-41714dfae3ee.png |width=650px]]  
   [[https://user-images.githubusercontent.com/108613686/179766860-e1e3291b-4167-47bd-a838-38bb0abdf942.png |width=650px]]  
 
+  - full width at half maximum (FWHM)  
+  [[https://user-images.githubusercontent.com/108613686/179769115-6475d52c-12c1-4e0e-98be-ffe7ee92368a.png|width = 400px]]  
+[(source: Wikipedia)](https://en.wikipedia.org/wiki/Full_width_at_half_maximum)  
 
-- Radiometric resolution  
+
+- Radiometric resolution (복사 또는 방사해상도)   
   - The radiometric resolution of an imaging system describes its ability to discriminate very slight differences in energy (intensity level)  
   - It depends on:  
     1. Radiance range-bits/pixel  
@@ -82,6 +86,3 @@
 
 
 
-
-
-- Spatial resolution 
