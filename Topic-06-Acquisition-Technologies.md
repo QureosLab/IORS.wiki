@@ -17,7 +17,7 @@
   [[https://user-images.githubusercontent.com/108613686/179640731-4168199e-7557-4e2e-aad5-487734008cd6.png|width = 450px]]  
 
 - Pushbroom  
-   [[https://user-images.githubusercontent.com/108613686/179640772-866a1098-0874-43fb-84ce-0569a8c6f0a9.png|width=450px]]  
+  [[https://user-images.githubusercontent.com/108613686/179660087-d1615ed9-adf5-493e-97b3-d9c330de9305.png| width=450px]]  
   - Uses a one-dimensional array of charged couple devices aligned in a direction perpendicular to the flight direction  
   - Each CCD aimed at a specific point on the ground with the neighboring CCD viewing the neighboring ground location  
   - Entire line of image data (line of pixels) acquired simultaneously  
