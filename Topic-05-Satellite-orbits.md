@@ -77,6 +77,17 @@ $`~~~~~~~~~~`$ $`\mu`$ : Earth's gravitational constant ($`3.986 \times 10^{14}~
 - Groundtrack of Landsat-8  
   [[https://user-images.githubusercontent.com/108613686/179524534-98c1e24a-e94a-4e42-8b25-9a8219f5ea7d.png |width = 400px]]  
 
-# Examples : GOES satellite (geostationary)  
+# Examples 
+- GOES satellite (geostationary)  
   [[https://user-images.githubusercontent.com/108613686/179660716-ff34770c-da00-41d9-95ba-046528d5a8a8.png|width = 600px]]  
+
+- Landsat 1-3  
+  - Sun-synchronous, circular orbit  
+  - Nominal altitude: 919 km  
+  - Orbital inclination: 99º (nearly polar; crosses equator at 9 degree)  
+  - 1 orbit/103 min. 14 orbits/day  
+  - Position below spacecraft moves: → 2,875 km/orbit → 40,250 km/day  
+  - Orbit 15 is displaced from orbit 1 at equator by 159 km → 18 days later, orbit 252 falls directly over orbit 1 → ~ 26 km of overlap between successive orbits  
+  - Path & Row World Reference System (WRS) → 57,784 scenes each 185 km wide and 170km long  
+
 
