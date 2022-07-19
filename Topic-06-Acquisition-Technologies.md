@@ -25,7 +25,7 @@
   [[https://user-images.githubusercontent.com/108613686/179640932-12af87f2-56b9-4db9-b214-418dd5db8937.png|width = 250px]] [[https://user-images.githubusercontent.com/108613686/179641065-9f3bdb3d-0333-4d92-8716-81883fdab704.png|width = 300px]]  
 
 
-# Sensors  
+# Active vs. Passive Sensors  
    [[https://user-images.githubusercontent.com/108613686/179657686-7187f480-b069-40e3-a44f-509182b027e9.png|width = 550px]]  
     [source: NASA](https://gpm.nasa.gov/education/images/active-and-passive-remote-sensing-diagram)  
    
@@ -39,6 +39,13 @@
   - Detect electromagnetic radiation that is backscattered from objects that are irradiated from artificially generated energy sources  
   - Energy sources = Radio, Sound, or Light Detection and Ranging systems  
 
+
+# Scanning vs. Imaging  
+ - Scanning System  
+  - System that senses a scene point by point (e.g., small areas within the scene) along successive lines over a finite time  
+  - Involves movement of either the entire sensor or of one or more of its components  
+ - Non-Scanning System (~ Framing system)  
+   - Sensors that either don’t sweep (e.g., laser) or that produce an image instantaneously (e.g., camera, eye, TV)  
 
 
 
