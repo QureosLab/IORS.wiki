@@ -16,3 +16,17 @@
 # Aerosols  
   [[https://user-images.githubusercontent.com/108613686/180099215-80d6b567-a375-476a-8bb8-90e434082b37.png|width = 500px]]  
 
+- Basic properties of aerosols  
+  - Atmospheric aerosols are solid or liquid particles or both suspended in air with diameters between about 0.002 µm to about 100 µm.  
+  - Interaction of the particulate matter (aerosols and clouds particles) with electromagnetic radiation is controlled by the particle size, composition, mixing state, shape and amount.  
+  - Atmospheric particles vary greatly in sources, production mechanisms, sizes, shapes, chemical composition, amount, distribution in space and time, and how long they survive in the atmosphere (i.e., lifetime)  
+
+- Primary and secondary aerosols  
+  - **Primary atmospheric aerosols** are particulates that emitted directly into the atmosphere (for instance, sea-salt, mineral aerosols (or dust), volcanic dust, smoke and soot, some organics).  
+  - **Secondary atmospheric aerosols** are particulates that formed in the atmosphere by gasto-particles conversion processes (for instance, sulfates, nitrates, organics)  
+
+- Classification of aerosols  
+  - By location in the atmosphere: stratospheric and tropospheric aerosols  
+  - By geographical location: marine(maritime), continental, rural, industrial, polar, desert aerosols, etc.  
+  - By producer: anthropogenic sources (biomass burning, gas to particle conversion; industrial processes; agriculture’s activities), and natural (sea-salt, dust storm, biomass burning, volcanic debris, gas to particle conversion)  
+
