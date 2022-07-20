@@ -7,6 +7,7 @@
 # Types of satellite  
 - By weight  
   - Large satellite (> 1000 kg), medium-sized satellite (> 500 kg), micro-satellite (> 10 kg), nano-satellite (> 1kg), small satellite  
+  - There is no unanimous criteria on this classification  
 - By sensors  
   - Optical (visible light, passive), radar (microwave, active), gravity, microwave (microwave, passive), infrared (passive)  
 - By usage  
