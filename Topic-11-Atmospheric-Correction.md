@@ -26,7 +26,7 @@
   - **Secondary atmospheric aerosols** are particulates that formed in the atmosphere by gasto-particles conversion processes (for instance, sulfates, nitrates, organics)  
 
 - Classification of aerosols  
-  - By location in the atmosphere: stratospheric and tropospheric aerosols  
-  - By geographical location: marine(maritime), continental, rural, industrial, polar, desert aerosols, etc.  
-  - By producer: anthropogenic sources (biomass burning, gas to particle conversion; industrial processes; agriculture’s activities), and natural (sea-salt, dust storm, biomass burning, volcanic debris, gas to particle conversion)  
+  - **By location in the atmosphere**: stratospheric and tropospheric aerosols  
+  - **By geographical location**: marine(maritime), continental, rural, industrial, polar, desert aerosols, etc.  
+  - **By producer**: anthropogenic sources (biomass burning, gas to particle conversion; industrial processes; agriculture’s activities), and natural (sea-salt, dust storm, biomass burning, volcanic debris, gas to particle conversion)  
 
