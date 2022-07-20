@@ -13,6 +13,9 @@
 - By usage  
   - earth observation (EO), communication, GPS, AIS, outer space observation  
 
+  [[https://user-images.githubusercontent.com/108613686/179867882-984cd939-d359-4eef-8c4f-dcfaf8fd13cc.png|width = 400px]]  
+
+
 # Satellite orbits  
 - Kepler's laws of planetary motion  
   - Satellite orbital period(주기) is proportional to satellite altitude.  
