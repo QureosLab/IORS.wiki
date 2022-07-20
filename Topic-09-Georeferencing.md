@@ -6,12 +6,21 @@
 - Geometric correction (기하보정) : activity to adjust spatial coordinates of data points so that they can have the right coordinates   
   - Geomtric correction does not warp image based on arbitrary functions.  
 
-- Finding correct coordinates vs. representing them in a regular grid  
+# Finding correct coordinates vs. representing them in a regular grid  
   - Finding correct coordinates of each data point (pixel in case of raster data)  
   -  
 
+# Sensor modelling  
+ [[https://user-images.githubusercontent.com/108613686/179870959-5153ca1d-3a1b-459f-b9e1-2bdef48aa0c0.png|width = 450px]]  
+- Exterior orientation  
+  - X, Y, Z : sensor's position vector in 3D space  
+  - omega, phi, kapp : attitude of the sensor (roll, pitch, yaw)  
+![image](https://user-images.githubusercontent.com/108613686/179871103-623e1389-23c1-4727-831e-6f23bbddf711.png)
+![image](https://user-images.githubusercontent.com/108613686/179871118-736012d6-096c-44d0-8ad2-fdd1ebb61db5.png)
 
-- Image warp or resampling  
+
+
+# Image warp or resampling  
 
  
 
