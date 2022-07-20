@@ -15,8 +15,7 @@
 - Exterior orientation  
   - X, Y, Z : sensor's position vector in 3D space  
   - omega, phi, kapp : attitude of the sensor (roll, pitch, yaw)  
-![image](https://user-images.githubusercontent.com/108613686/179871103-623e1389-23c1-4727-831e-6f23bbddf711.png)
-![image](https://user-images.githubusercontent.com/108613686/179871118-736012d6-096c-44d0-8ad2-fdd1ebb61db5.png)
+  [[https://user-images.githubusercontent.com/108613686/179871103-623e1389-23c1-4727-831e-6f23bbddf711.png|width = 300px]] [[https://user-images.githubusercontent.com/108613686/179871118-736012d6-096c-44d0-8ad2-fdd1ebb61db5.png|width = 300px]] 
 
 
 
