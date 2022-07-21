@@ -3,7 +3,7 @@
   [[https://user-images.githubusercontent.com/108613686/179930849-c52b9432-5eec-4f1e-8a9e-dfda13f82d4e.png|width=550px]]  
 - The atmosphere is a medium consisting of a variety of gases and aerosols between satellite sensors and the Earth’s surface.  
 
-# Atmospheric profile  
+# Atmospheric layers  
   [[https://user-images.githubusercontent.com/108613686/180099723-94320b39-ab48-485f-b40d-f7ed3e909774.png|width=500px]]  
 - The [troposphere](https://scied.ucar.edu/learning-zone/atmosphere/troposphere) is the lowest layer of our atmosphere. Starting at ground level, it extends upward to about 10 km (6.2 miles or about 33,000 feet) above sea level. We humans live in the troposphere, and nearly all weather occurs in this lowest layer. Most clouds appear here, mainly because 99% of the water vapor in the atmosphere is found in the troposphere. [Air pressure drops, and temperatures get colder, as you climb higher in the troposphere](https://scied.ucar.edu/learning-zone/atmosphere/change-atmosphere-altitude).    
 
