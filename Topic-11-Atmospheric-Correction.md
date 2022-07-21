@@ -5,11 +5,11 @@
 
 # Atmospheric scattering  
  The size parameter is defined as  
-$`\kai = \frac{2\pir}{\lambda}`$  
+$`\chi = \frac{2\pi r}{\lambda}`$  
 , where $`r`$ is the radius of the sphere.  
 
 - Rayleigh scattering  
-  - If $`\kai`$ is smaller than 0.01, the _Rayleigh scattering_ formulas are valid. 
+  - If $`\chi`$ is smaller than 0.01, the _Rayleigh scattering_ formulas are valid. 
   - Rayleigh scattering is easy to handle in remote sensing because its priciples are easily understood.  
   - The only variable is the optical depth, which is quite stable globally.  
 
