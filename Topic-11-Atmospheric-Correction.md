@@ -52,7 +52,7 @@
   - For most multispectral sensors, we are concerned mainly with water vapor and ozone since other gases absorb energy in a very narrow spectral range in the optical region and their concentrations are quite stable.  
 
 - Impact of water vapor (left) and ozone (right)  
-  [[https://user-images.githubusercontent.com/108613686/180103756-52790e20-544b-4619-87db-b0a276a19fa6.png|width = 300px]] [[https://user-images.githubusercontent.com/108613686/180103844-98570375-e44b-4b5a-87bf-22bb33cf0f0b.png|width= 300px]]  
+  [[https://user-images.githubusercontent.com/108613686/180103921-6b1fb41a-ca6e-4248-9fee-75056559ffd3.png|width=400px]] [[https://user-images.githubusercontent.com/108613686/180103844-98570375-e44b-4b5a-87bf-22bb33cf0f0b.png|width= 400px]]  
 
 
 
