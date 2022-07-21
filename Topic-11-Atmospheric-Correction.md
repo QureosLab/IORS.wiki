@@ -3,6 +3,21 @@
   [[https://user-images.githubusercontent.com/108613686/179930849-c52b9432-5eec-4f1e-8a9e-dfda13f82d4e.png|width=550px]]  
 - The atmosphere is a medium consisting of a variety of gases and aerosols between satellite sensors and the Earth’s surface.  
 
+# Atmospheric scattering  
+ The size parameter is defined as  
+$`\kai = \frac{2\pir}{\lambda}`$  
+, where $`r`$ is the radius of the sphere.  
+
+- Rayleigh scattering  
+  - If $`\kai`$ is smaller than 0.01, the _Rayleigh scattering_ formulas are valid. 
+  - Rayleigh scattering is easy to handle in remote sensing because its priciples are easily understood.  
+  - The only variable is the optical depth, which is quite stable globally.  
+
+  [[https://user-images.githubusercontent.com/108613686/180102582-21f63f43-7fc8-43ed-a5a9-1056891b96a4.png|width = 300px]]  [[https://user-images.githubusercontent.com/108613686/180102907-5a131f6f-a480-4576-8efd-871e5fb610a0.png|width = 300px]]  
+
+
+
+
 # Atmospheric profile  
   [[https://user-images.githubusercontent.com/108613686/180099723-94320b39-ab48-485f-b40d-f7ed3e909774.png|width=500px]]  
 
