@@ -3,25 +3,8 @@
   [[https://user-images.githubusercontent.com/108613686/179930849-c52b9432-5eec-4f1e-8a9e-dfda13f82d4e.png|width=550px]]  
 - The atmosphere is a medium consisting of a variety of gases and aerosols between satellite sensors and the Earth’s surface.  
 
-# Atmospheric scattering  
- The size parameter is defined as  
-$`\chi = \frac{2\pi r}{\lambda}`$  
-, where $`r`$ is the radius of the sphere.  
-
-- Rayleigh scattering  
-  - If $`\chi`$ is smaller than 0.01, the _Rayleigh scattering_ formulas are valid. 
-  - Rayleigh scattering is easy to handle in remote sensing because its priciples are easily understood.  
-  - The only variable is the optical depth, which is quite stable globally.  
-
-  [[https://user-images.githubusercontent.com/108613686/180102582-21f63f43-7fc8-43ed-a5a9-1056891b96a4.png|width = 300px]]  [[https://user-images.githubusercontent.com/108613686/180102907-5a131f6f-a480-4576-8efd-871e5fb610a0.png|width = 300px]]  
-
-
-
-
 # Atmospheric profile  
   [[https://user-images.githubusercontent.com/108613686/180099723-94320b39-ab48-485f-b40d-f7ed3e909774.png|width=500px]]  
-
-
 
 # Atmospheric gases  
   [[https://user-images.githubusercontent.com/108613686/180099081-1405baca-b196-4034-9c80-a25f7572c04a.png|width=500px]]  
@@ -44,4 +27,32 @@ $`\chi = \frac{2\pi r}{\lambda}`$
   - **By location in the atmosphere**: stratospheric and tropospheric aerosols  
   - **By geographical location**: marine(maritime), continental, rural, industrial, polar, desert aerosols, etc.  
   - **By producer**: anthropogenic sources (biomass burning, gas to particle conversion; industrial processes; agriculture’s activities), and natural (sea-salt, dust storm, biomass burning, volcanic debris, gas to particle conversion)  
+
+# Atmospheric scattering  
+ The size parameter is defined as  
+```math
+\chi = \frac{2\pi r}{\lambda}
+```
+, where $`r`$ is the radius of the sphere.  
+
+- Rayleigh scattering  
+  - If $`\chi`$ is smaller than 0.01, the _Rayleigh scattering_ formulas are valid. 
+  - Rayleigh scattering is easy to handle in remote sensing because its priciples are easily understood.  
+  - The only variable is the optical depth, which is quite stable globally.  
+
+  [[https://user-images.githubusercontent.com/108613686/180102582-21f63f43-7fc8-43ed-a5a9-1056891b96a4.png|width = 300px]]  [[https://user-images.githubusercontent.com/108613686/180102907-5a131f6f-a480-4576-8efd-871e5fb610a0.png|width = 300px]]  
+
+- Mie scattering  
+  - If the particle size is very close to the wavelength (i.e. 0.1 < $`\chi`$ <50), such as the most aerosol particles in the atmosphere, their scattering behavior can be characterized by **Mie scattering**.  
+  [[https://user-images.githubusercontent.com/108613686/180103364-0d28eaf0-eba1-4bf6-80b5-14057456c9cf.png|width = 500px]]  
+
+# Atmospheric absorption  
+- Gas absorption  
+  - Absorption is caused mainly by atmospheric gases such as water vapor, ozone, and oxygen, as well as aerosols.  
+  - For most multispectral sensors, we are concerned mainly with water vapor and ozone since other gases absorb energy in a very narrow spectral range in the optical region and their concentrations are quite stable.  
+
+- Impact of water vapor (left) and ozone (right)  
+  [[https://user-images.githubusercontent.com/108613686/180103756-52790e20-544b-4619-87db-b0a276a19fa6.png|width = 300px]] [[https://user-images.githubusercontent.com/108613686/180103844-98570375-e44b-4b5a-87bf-22bb33cf0f0b.png|width= 300px]]  
+
+
 
