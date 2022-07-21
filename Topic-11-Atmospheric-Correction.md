@@ -54,5 +54,20 @@
 - Impact of water vapor (left) and ozone (right)  
   [[https://user-images.githubusercontent.com/108613686/180103921-6b1fb41a-ca6e-4248-9fee-75056559ffd3.png|width=400px]] [[https://user-images.githubusercontent.com/108613686/180103844-98570375-e44b-4b5a-87bf-22bb33cf0f0b.png|width= 400px]]  
 
+- Vertical profile of ozone  
+  [[https://user-images.githubusercontent.com/108613686/180104043-82fe0aa5-55f9-4c73-9b69-70c49cb09e34.png|width=500px]]  
+
+- Vertical profile of water vapor  
+  [[https://user-images.githubusercontent.com/108613686/180104221-87dbb5e3-fced-4605-81db-2f458898f1f3.png|width = 500px]]  
+
+- Total transmittance of a standard atmosphere  
+  [[https://user-images.githubusercontent.com/108613686/180104130-2c238c67-babd-4f68-a550-a5942a79cbaa.png|width=600px]]  
+
+- Downward solar radiation and the attenuation by atmospheric gases  
+  [[https://user-images.githubusercontent.com/108613686/180104317-cc59390a-29f5-4d7d-9d4d-f3bd810087db.png|width = 600px]]  
+
+
+
+
 
 
