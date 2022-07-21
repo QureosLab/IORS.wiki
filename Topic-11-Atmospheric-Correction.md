@@ -5,6 +5,14 @@
 
 # Atmospheric profile  
   [[https://user-images.githubusercontent.com/108613686/180099723-94320b39-ab48-485f-b40d-f7ed3e909774.png|width=500px]]  
+- The [troposphere](https://scied.ucar.edu/learning-zone/atmosphere/troposphere) is the lowest layer of our atmosphere. Starting at ground level, it extends upward to about 10 km (6.2 miles or about 33,000 feet) above sea level. We humans live in the troposphere, and nearly all weather occurs in this lowest layer. Most clouds appear here, mainly because 99% of the water vapor in the atmosphere is found in the troposphere. [Air pressure drops, and temperatures get colder, as you climb higher in the troposphere](https://scied.ucar.edu/learning-zone/atmosphere/change-atmosphere-altitude).    
+
+- The next layer up is called the [stratosphere](https://scied.ucar.edu/learning-zone/atmosphere/stratosphere). The stratosphere extends from the top of the troposphere to about 50 km (31 miles) above the ground. The infamous ozone layer is found within the stratosphere. Ozone molecules in this layer absorb high-energy ultraviolet (UV) light from the Sun, converting the UV energy into heat. Unlike the troposphere, the stratosphere actually gets warmer the higher you go! That trend of rising temperatures with altitude means that air in the stratosphere lacks the turbulence and updrafts of the troposphere beneath. Commercial passenger jets fly in the lower stratosphere, partly because this less-turbulent layer provides a smoother ride. The jet stream flows near the border between the troposphere and the stratosphere.  
+
+- Above the stratosphere is the [mesosphere](https://scied.ucar.edu/learning-zone/atmosphere/mesosphere). It extends upward to a height of about 85 km (53 miles) above our planet. Most meteors burn up in the mesosphere. Unlike the stratosphere, temperatures once again grow colder as you rise up through the mesosphere. The coldest temperatures in Earth's atmosphere, about -90° C (-130° F), are found near the top of this layer. The air in the mesosphere is far too thin to breathe (the air pressure at the bottom of the layer is well below 1% of the pressure at sea level and continues dropping as you go higher).  
+
+- The layer of very rare air above the mesosphere is called the [thermosphere](https://scied.ucar.edu/learning-zone/atmosphere/thermosphere). High-energy X-rays and UV radiation from the Sun are absorbed in the thermosphere, raising its temperature to hundreds or at times thousands of degrees. However, the air in this layer is so thin that it would feel freezing cold to us! In many ways, the thermosphere is more like outer space than a part of the atmosphere. Many satellites actually orbit Earth within the thermosphere! Variations in the amount of energy coming from the Sun exert a powerful influence on both the height of the top of this layer and the temperature within it. Because of this, the top of the thermosphere can be found anywhere between 500 and 1,000 km (311 to 621 miles) above the ground. Temperatures in the upper thermosphere can range from about 500° C (932° F) to 2,000° C (3,632° F) or higher. The aurora, the Northern Lights and Southern Lights, occur in the thermosphere.  
+
 
 # Atmospheric gases  
   [[https://user-images.githubusercontent.com/108613686/180099081-1405baca-b196-4034-9c80-a25f7572c04a.png|width=500px]]  
@@ -55,10 +63,10 @@
   [[https://user-images.githubusercontent.com/108613686/180103921-6b1fb41a-ca6e-4248-9fee-75056559ffd3.png|width=400px]] [[https://user-images.githubusercontent.com/108613686/180103844-98570375-e44b-4b5a-87bf-22bb33cf0f0b.png|width= 400px]]  
 
 - Vertical profile of ozone  
-  [[https://user-images.githubusercontent.com/108613686/180104043-82fe0aa5-55f9-4c73-9b69-70c49cb09e34.png|width=500px]]  
+  [[https://user-images.githubusercontent.com/108613686/180104043-82fe0aa5-55f9-4c73-9b69-70c49cb09e34.png|width=600px]]  
 
 - Vertical profile of water vapor  
-  [[https://user-images.githubusercontent.com/108613686/180104221-87dbb5e3-fced-4605-81db-2f458898f1f3.png|width = 500px]]  
+  [[https://user-images.githubusercontent.com/108613686/180104221-87dbb5e3-fced-4605-81db-2f458898f1f3.png|width = 600px]]  
 
 - Total transmittance of a standard atmosphere  
   [[https://user-images.githubusercontent.com/108613686/180104130-2c238c67-babd-4f68-a550-a5942a79cbaa.png|width=600px]]  
