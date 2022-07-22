@@ -45,6 +45,7 @@
 [Source: Sishodia, R. P., Ray, R. L., & Singh, S. K. (2020). Applications of remote sensing in precision agriculture: A review. Remote Sensing, 12(19), 3136.](https://www.mdpi.com/2072-4292/12/19/3136)  
 
 - Indices in meteorological satellites  
-
+  - Himawari-8 products  
+  - July, 22nd, 2022 (9AM in Korean standard time)  
   [[https://user-images.githubusercontent.com/108613686/180362513-a0174f4c-3d03-4daa-b8e2-23c655a0b5fe.png|width = 600px]]  
 
