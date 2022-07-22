@@ -4,7 +4,9 @@
   - For an image matrix of dimension $`m \times n \times p`$, spectral feature extraction reduces the data set into $`m \times n \times k`$  (k < p)  
   - So, this is a type of _**dimension reduction**_  
   - Why dimension reduction?  
-     - Original dimensionality is too high compared to the information content (e.g. hyperspectral data)     
+     - Original dimensionality is too high for the information content (e.g. hyperspectral data)  
+     - To extract imporant or meaningful information from the data, which is difficult to see in the original features  
+     - To reduce the data volume  (DR is used for data compression, too)      
 
 
 # PCA
