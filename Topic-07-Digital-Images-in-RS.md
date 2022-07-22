@@ -11,6 +11,10 @@
   - i and j for a pixel are the same in all bands  
   - a pixel’s BV may vary from band to band  
 
+# Formats for Image Matrix  
+  [[https://user-images.githubusercontent.com/108613686/180353708-d5683246-2034-4c79-8c8a-6b90590cb7ea.png|width = 500px]]  
+
+
 # Representing Colors  
 - True, false, and panchromatic (monochromatic) images  
   [[https://user-images.githubusercontent.com/108613686/179762977-65730134-f36b-4c24-a76d-d3d46d1e41fa.png| width=550px]]  
