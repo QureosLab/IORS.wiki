@@ -1,3 +1,9 @@
+# Feature extraction in digital image   
+- Spectral vs. Spatial  
+- Spectral feature extraction  
+  - For M x N x 
+
+
 # PCA
 
 - Original image  
