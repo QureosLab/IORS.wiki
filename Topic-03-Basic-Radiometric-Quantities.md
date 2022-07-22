@@ -115,4 +115,7 @@ numerically equal to the square of the radius
 radiatively active matter, change in intensity along the path ds is proportional to the amount of matter in the path.  
   - **For extinction** : $` dI_{\lambda} = -\beta_{e, \lambda}I_{\lambda}ds `$  
   - **For emission** : $` dI_{\lambda} = \beta_{e, \lambda}J_{\lambda}ds `$  
-  - where $`\beta_{e, \lambda}`$ is the **_volume extinction coefficient_** (LENGTH$`^{-1}`$ and $`J_{\lambda}`$ is the **_source function_**.  
+  - where $`\beta_{e, \lambda}`$ is the **_volume extinction coefficient_** (LENGTH$`^{-1}`$) and $`J_{\lambda}`$ is the **_source function_**.  
+  - Extinction coefficient  = absorption coefficient + scattering coefficient  
+         namely, $` \beta_{e, \lambda} = \beta_{a, \lambda} + \beta{s, \lambda} `$  
+
