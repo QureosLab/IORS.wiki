@@ -39,3 +39,7 @@
 
   [[https://user-images.githubusercontent.com/108613686/180359680-65114017-924f-4535-830b-18636707474e.png|width = 550px]]  
 
+- Many more indeces  
+  [[https://user-images.githubusercontent.com/108613686/180360664-74c6fb1f-6983-415d-bed6-f0aaa5a061dd.png|width = 600px]]  
+[Source: Sishodia, R. P., Ray, R. L., & Singh, S. K. (2020). Applications of remote sensing in precision agriculture: A review. Remote Sensing, 12(19), 3136.](https://www.mdpi.com/2072-4292/12/19/3136)  
+
