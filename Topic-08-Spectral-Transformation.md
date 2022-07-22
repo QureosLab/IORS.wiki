@@ -38,4 +38,3 @@
 ```
   - where $`\rho_{NIR}`$ and $`\rho_{SWIR}`$ means the reflectance in near-infrared and short-wave infrared spectral region.  
   [[https://user-images.githubusercontent.com/108613686/180359680-65114017-924f-4535-830b-18636707474e.png|width = 550px]]  
-
