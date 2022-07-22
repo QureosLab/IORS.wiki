@@ -1,7 +1,8 @@
 # Feature extraction in digital image   
 - Spectral vs. Spatial  
 - Spectral feature extraction  
-  - For M x N x 
+  - For an image matrix of dimension $`m \times n \times p`$, spectral feature extraction reduces the data set into $`m \times n \times k`$  (k < p)  
+  -    
 
 
 # PCA
