@@ -24,12 +24,13 @@
 [[https://user-images.githubusercontent.com/108613686/179773763-f7b6835d-73cb-4f3f-b0c8-a0b985f583b8.png| width = 200px]]  [[https://user-images.githubusercontent.com/108613686/179773849-27343be7-b5ea-418f-81ed-d3409e5e2b87.png|width= 200px]] 
 
 # Various Indecies  
-- Normalized Vegetation Difference Index (NDVI)  
+- Normalized Vegetation Difference Index (NDVI) 
+  - Formula   
 ```math
  NDVI = \frac{\rho_{NIR} - \rho_{Red}}{\rho_{NIR} + \rho_{Red}}
 ```  
- - where $`\rho_{NIR}`$ and $`\rho_{Red}`$ means the reflectance in near-infrared and red spectral region.  
- - The original data ($`m \times n \times p`$) reduces to $`m \times n \times 1`$  
+  - where $`\rho_{NIR}`$ and $`\rho_{Red}`$ means the reflectance in near-infrared and red spectral region.  
+  - The original data ($`m \times n \times p`$) reduces to $`m \times n \times 1`$  
 
 - Normalized Burn Ratio (NBR)  
 
