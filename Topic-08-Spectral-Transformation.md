@@ -28,4 +28,5 @@
 ```math
  NDVI = \frac{\rho_{NIR} - \rho_{Red}}{\rho_{NIR} + \rho_{Red}}
 ```
+- The original data ($`m \times n \times p`$) reduces to $`m \times n \times 1`$  
 
