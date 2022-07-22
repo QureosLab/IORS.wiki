@@ -4,7 +4,7 @@
 - Airborne (aircraft, drone, kite, etc)  
 - Space-borne (satellite, space station, etc)  
 
-# Types of satellite  
+# Taxonomy of satellite  
 - By weight  
   - Large satellite (> 1000 kg), medium-sized satellite (> 500 kg), micro-satellite (> 10 kg), nano-satellite (> 1kg), small satellite  
   - There is no unanimous criteria on this classification  
@@ -13,6 +13,9 @@
 - By usage  
   - earth observation (EO), communication, GPS, AIS, outer space observation  
   [[https://user-images.githubusercontent.com/108613686/179867882-984cd939-d359-4eef-8c4f-dcfaf8fd13cc.png|width = 400px]]  
+- By purposes (among EO satellites)  
+  - meteorological (mostly on a geostationary orbit), atmospheric gas (CO2), land, ocean color, forestry (lidar, optical, SAR), hydrologocial (soil moisture, microwave), radiation budget, sand dust, sea surface height (for ocean current, altimeter), and etc. 
+
 
 # Satellite orbits  
 - Kepler's laws of planetary motion  
