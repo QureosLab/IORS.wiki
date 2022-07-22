@@ -119,12 +119,16 @@ radiatively active matter, change in intensity along the path ds is proportional
   - Extinction coefficient  = absorption coefficient + scattering coefficient  
          namely, $` \beta_{e, \lambda} = \beta_{a, \lambda} + \beta_{s, \lambda} `$  
 
-* Optical depth  
+# Optical depth  
+
 - Optical depth of a medium between points $`s_1`$ and $`s_2`$ is defined as  
-  - $`\tau_{\lambda}(s_2;s_1) = \int_{s_1}{s_2} \beta_{e, \lambda}(s)ds `$
+  - $`\tau_{\lambda}(s_2;s_1) = \int_{s_1}{s_2} \beta_{e, \lambda}(s)ds `$  
+
 - If $`\beta_{e, \lambda}(s)ds `$ does not depend on position (called a homogeneous optical path), then 
-  - $` \beta_{e, \lambda}(s)= \beta_{e, \lambda}`$ and $` \tau_{\lambda}(s_2;s_1)  = \beta_{e, \lambda}(s_2-s_1) = \beta_{e, \lambda}\cdot s `$  
+  - $` \beta_{e, \lambda}(s)= \beta_{e, \lambda}`$ and $` \tau_{\lambda}(s_2;s_1)  = \beta_{e, \lambda}(s_2-s_1) = \beta_{e, \lambda}\cdot s `$   
+
 - For this case, the extinction law can be expressed as  
-  - $` I_{\lambda} = I_0 exp(-\tau) = I_0 exp(-\beta_{e, \lambda}s)   `$  
+  - $` I_{\lambda} = I_0 exp(-\tau) = I_0 exp(-\beta_{e, \lambda}s)   `$   
+
   [[https://user-images.githubusercontent.com/108613686/180439899-f787fec8-c5e9-43da-bb28-73f329bb38e6.png|width = 500px]] 
 
