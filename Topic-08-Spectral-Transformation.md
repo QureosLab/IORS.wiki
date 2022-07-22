@@ -25,11 +25,11 @@
 
 # Various Indecies  
 - Normalized Vegetation Difference Index (NDVI)
-- ```math
+```math
  NDVI = \frac{\rho_{NIR} - \rho_{Red}}{\rho_{NIR} + \rho_{Red}}
 ```  
-  - where $`\rho_{NIR}`$ and $`\rho_{Red}`$ means the reflectance in near-infrared and red spectral region.  
-  - The original data ($`m \times n \times p`$) reduces to $`m \times n \times 1`$  
+   - where $`\rho_{NIR}`$ and $`\rho_{Red}`$ means the reflectance in near-infrared and red spectral region.  
+   - The original data ($`m \times n \times p`$) reduces to $`m \times n \times 1`$  
 
 - Normalized Burn Ratio (NBR)  
 
