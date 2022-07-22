@@ -7,7 +7,7 @@
      - Original dimensionality is too high for the information content (e.g. hyperspectral data)  
      - To extract imporant or meaningful information from the data, which is difficult to see in the original features  
      - To reduce the data volume  (DR is used for data compression, too)      
-
+  - Examples include band ratio, various indecies, principal component analysis (PCA), minimum noise fraction (MNF), etc.  
 
 # PCA
 
@@ -22,4 +22,10 @@
 
 - Original image (left) and reconstructed from PC1 and PC2 (PC3 removed) (right)   
 [[https://user-images.githubusercontent.com/108613686/179773763-f7b6835d-73cb-4f3f-b0c8-a0b985f583b8.png| width = 200px]]  [[https://user-images.githubusercontent.com/108613686/179773849-27343be7-b5ea-418f-81ed-d3409e5e2b87.png|width= 200px]] 
+
+# Various Indecies  
+- Normalized Vegetation Difference Index (NDVI)
+```math
+ NDVI = \frac{\rho_{NIR} - \rho_{Red}}{\rho_{NIR} + \rho_{Red}}
+```
 
