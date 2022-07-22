@@ -107,13 +107,12 @@ numerically equal to the square of the radius
   - **Absorption** is a process that removes the radiant energy from an electromagnetic field and transfers it to other forms of energy.  
   - **Scattering** is a process that **_does not_** remove energy from the radiation field, but may redirect it.  
 
+  [[https://user-images.githubusercontent.com/108613686/180438468-72b28d30-386a-4f97-8c4a-68882479c3e3.png|width = 550px]]  
 
-
-
-
-$`  `$ 
-$`a^2 + b^2 = c^2`$
-
-```math
-e^{i\pi} + 1 = 0
-```
+* Beer-Bouguer-Lambert law (Beer's law in short)  
+  - The fundamental law of extinction is the Beer-Bouguer-Lambert law, which states that the extinction process is linear in the intensity and amount of radiatively active matter, provided that the physical state (i.e., T, P, composition) is held constant.  
+  - For a small volume $`\Delta V`$ of infinitesimal length $`ds`$ and area $`\Delta A`$ containing 
+radiatively active matter, change in intensity along the path ds is proportional to the amount of matter in the path.  
+  - **For extinction** : $` dI_{\lambda} = -\beta_{e, \lambda}I_{\lambda}ds `$  
+  - **For emission** : $` dI_{\lambda} = \beta_{e, \lambda}J_{\lambda}ds `$  
+  - where $`\beta_{e, \lambda}`$ is the **_volume extinction coefficient_** (LENGTH$`^{-1}`$ and $`J_{\lambda}`$ is the **_source function_**.  
