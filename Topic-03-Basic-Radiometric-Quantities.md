@@ -128,7 +128,7 @@ radiatively active matter, change in intensity along the path ds is proportional
   - $` \beta_{e, \lambda}(s)= \beta_{e, \lambda}~`$  and $`~ \tau_{\lambda}(s_2;s_1)  = \beta_{e, \lambda}(s_2-s_1) = \beta_{e, \lambda}\cdot s `$   
 
 - For this case, the extinction law can be expressed as  
-  - $` I_{\lambda} = I_0 exp(-\tau) = I_0 exp(-\beta_{e, \lambda}s)   `$   
+  - $` I_{\lambda} = I_0 \cdot exp(-\tau) = I_0 \cdot exp(-\beta_{e, \lambda}\cdot s)   `$   
 
   [[https://user-images.githubusercontent.com/108613686/180439899-f787fec8-c5e9-43da-bb28-73f329bb38e6.png|width = 500px]] 
 
