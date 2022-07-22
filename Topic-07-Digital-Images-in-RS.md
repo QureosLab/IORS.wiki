@@ -12,6 +12,8 @@
   - a pixel’s BV may vary from band to band  
 
 # Formats for Image Matrix  
+  [[https://user-images.githubusercontent.com/108613686/180354148-32e95103-4ab6-49b4-9211-0a0dcc73c3cc.png|width = 500px]]  
+
   [[https://user-images.githubusercontent.com/108613686/180353708-d5683246-2034-4c79-8c8a-6b90590cb7ea.png|width = 500px]]  
 
 
