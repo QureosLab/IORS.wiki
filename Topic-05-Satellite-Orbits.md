@@ -14,7 +14,10 @@
   - earth observation (EO), communication, GPS, AIS, outer space observation  
   [[https://user-images.githubusercontent.com/108613686/179867882-984cd939-d359-4eef-8c4f-dcfaf8fd13cc.png|width = 400px]]  
 - By purposes (among EO satellites)  
-  - meteorological (mostly on a geostationary orbit), atmospheric gas (CO2), land, ocean color, forestry (lidar, optical, SAR), hydrologocial (soil moisture, microwave), radiation budget, sand dust, sea surface height (for ocean current, altimeter), and etc. 
+  - **Atmosphere**: meteorological (mostly on a geostationary orbit), atmospheric gas (CO2)  
+  - **Terrestrial**: forestry (lidar, optical, SAR), hydrologocial (soil moisture, microwave), sand dust   
+  - **Ocean**: ocean color (optical), sea surface height (for ocean current, altimeter), sea ice (SAR, LiDAR)  
+  - **General**: radiation budget (for albedo estimation)  
 
 
 # Satellite orbits  
