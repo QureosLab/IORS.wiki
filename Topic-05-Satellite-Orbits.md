@@ -16,8 +16,8 @@
 - By purposes (among EO satellites)  
   - **Atmosphere**: meteorological (mostly on a geostationary orbit), atmospheric gas (CO2)  
   - **Terrestrial**: forestry (lidar, optical, SAR), hydrologocial (soil moisture, microwave), sand dust   
-  - **Ocean**: ocean color (optical), sea surface height (for ocean current, altimeter), sea ice (SAR, LiDAR)  
-  - **General**: radiation budget (for albedo estimation)  
+  - **Ocean**: ocean color (optical), sea surface height (for ocean current, altimeter), sea ice (SAR, LiDAR), surface temeperature (infrared)   
+  - **General**: radiation budget (for albedo estimation), gravity (for underwater topography e.g. GRACE satellite)  
 
 
 # Satellite orbits  
