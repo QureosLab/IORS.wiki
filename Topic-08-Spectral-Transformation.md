@@ -31,6 +31,17 @@
  NDVI = \frac{\rho_{NIR} - \rho_{Red}}{\rho_{NIR} + \rho_{Red}}
 ```  
 
+- Reflectance spectrum   
+  [[https://user-images.githubusercontent.com/108613686/180584419-50d6df35-cd66-40a0-a5d9-c18362774244.png|width = 600px]] 
+[(source: ScienceDirect)](https://www.sciencedirect.com/topics/earth-and-planetary-sciences/spectral-reflectance)  
+
+- RGB vs. NDVI  
+  [[https://user-images.githubusercontent.com/108613686/180584393-d0e72564-ad8e-4390-aad6-dc9f37e8c9ab.png|width = 600px]]  
+[(Guan, S., Fukami, K., Matsunaka, H., Okami, M., Tanaka, R., Nakano, H., ... & Takahashi, K. (2019). Assessing correlation of high-resolution NDVI with fertilizer application level and yield of rice and wheat crops using small UAVs. Remote Sensing, 11(2), 112.)](https://www.mdpi.com/2072-4292/11/2/112)  
+
+
+
+
 - Normalized Burn Ratio (NBR)  
   - When $`\rho_{NIR}`$ and $`\rho_{SWIR}`$ means the reflectance in near-infrared and short-wave infrared spectral region.  
 ```math
