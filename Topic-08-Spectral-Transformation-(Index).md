@@ -7,7 +7,7 @@
      - Original dimensionality is too high for the information content (e.g. hyperspectral data)  
      - To extract imporant or meaningful information from the data, which is difficult to see in the original features  
      - To reduce the data volume  (DR is used for data compression, too)      
-  - Examples include band ratio, various indecies, principal component analysis (PCA), minimum noise fraction (MNF), etc.  
+  - Examples include band ratio, various indices, principal component analysis (PCA), minimum noise fraction (MNF), etc.  
 
 # PCA
 
@@ -23,7 +23,7 @@
 - Original image (left) and reconstructed from PC1 and PC2 (PC3 removed) (right)   
 [[https://user-images.githubusercontent.com/108613686/179773763-f7b6835d-73cb-4f3f-b0c8-a0b985f583b8.png| width = 200px]]  [[https://user-images.githubusercontent.com/108613686/179773849-27343be7-b5ea-418f-81ed-d3409e5e2b87.png|width= 200px]] 
 
-# Various Indecies  
+# Various Indices  
 - Normalized Vegetation Difference Index (NDVI) 
   - The original data ($`m \times n \times p`$) reduces to $`m \times n \times 1`$  
   - When $`\rho_{NIR}`$ and $`\rho_{Red}`$ means the reflectance in near-infrared and red spectral region,   
@@ -50,7 +50,7 @@
 
   [[https://user-images.githubusercontent.com/108613686/180359680-65114017-924f-4535-830b-18636707474e.png|width = 550px]]  
 
-- Many more indices (mainly for land area)  
+- Indices (mainly for land area)  
 
   [[https://user-images.githubusercontent.com/108613686/180360664-74c6fb1f-6983-415d-bed6-f0aaa5a061dd.png|width = 600px]]    
 [Source: Sishodia, R. P., Ray, R. L., & Singh, S. K. (2020). Applications of remote sensing in precision agriculture: A review. Remote Sensing, 12(19), 3136.](https://www.mdpi.com/2072-4292/12/19/3136)  
