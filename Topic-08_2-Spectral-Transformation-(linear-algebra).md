@@ -32,13 +32,13 @@
   [[https://user-images.githubusercontent.com/108613686/180646148-221f07e6-2218-4957-ae17-0252943b4183.png|width = 600px]]  
 
 - Cholesky decomposition  
-  [[https://user-images.githubusercontent.com/108613686/180646167-21df9c06-a4b6-44b0-bcca-9b1a5ee0db08.png|width = 600px]]  
+  [[https://user-images.githubusercontent.com/108613686/180646167-21df9c06-a4b6-44b0-bcca-9b1a5ee0db08.png|width = 500px]]  
 
 - QR decomposition  
-  [[https://user-images.githubusercontent.com/108613686/180646176-f958020f-17e8-46e5-891d-eec75f75cc14.png|width = 600px]]  
+  [[https://user-images.githubusercontent.com/108613686/180646176-f958020f-17e8-46e5-891d-eec75f75cc14.png|width = 500px]]  
 
 -Eigenvalue decomposition  
-  [[https://user-images.githubusercontent.com/108613686/180646184-d173a928-3980-498e-b9f4-a6a80698f835.png|width = 600px]]  
+  [[https://user-images.githubusercontent.com/108613686/180646184-d173a928-3980-498e-b9f4-a6a80698f835.png|width = 500px]]  
 
 # Eigenvalue decomposition  
 - Eigenvalues and eigenvectors  
