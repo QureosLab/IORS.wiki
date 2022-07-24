@@ -20,8 +20,36 @@
 - Matrix representation of Ls  
   [[https://user-images.githubusercontent.com/108613686/180645337-26a52f46-d6a4-4284-9a76-d5ca47d74412.png|width = 600px]]  
 
+# Matrix decomposition  
+- Matrix decomposition  
+  - LU decomposition  
+  - Cholesky decomposition  
+  - QR decomposition  
+  - Eigen(value) decomposition  
+  - Singular value decomposition  
+
+- LU decomposition  
+  [[https://user-images.githubusercontent.com/108613686/180646148-221f07e6-2218-4957-ae17-0252943b4183.png|width = 600px]]  
+
+- Cholesky decomposition  
+  [[https://user-images.githubusercontent.com/108613686/180646167-21df9c06-a4b6-44b0-bcca-9b1a5ee0db08.png|width = 600px]]  
+
+- QR decomposition  
+  [[https://user-images.githubusercontent.com/108613686/180646176-f958020f-17e8-46e5-891d-eec75f75cc14.png|width = 600px]]  
+
+-Eigenvalue decomposition  
+  [[https://user-images.githubusercontent.com/108613686/180646184-d173a928-3980-498e-b9f4-a6a80698f835.png|width = 600px]]  
+
+# Eigenvalue decomposition  
 - Eigenvalues and eigenvectors  
   [[https://user-images.githubusercontent.com/108613686/180645483-f3038913-2dd0-4aad-97b5-facee1989db9.png|width = 650px]]  
+
+- Example  
+  [[https://user-images.githubusercontent.com/108613686/180646022-aa026daf-c87d-4eeb-8de0-b1842eb0ccab.png|width = 600px]]  
+  [[https://user-images.githubusercontent.com/108613686/180646048-828b1b4c-5646-4685-9d29-4f6da7c76c12.png|width = 600px]]  
+
+
+
 
 
 
