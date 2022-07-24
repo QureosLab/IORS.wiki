@@ -2,7 +2,7 @@
 - Linear system (LS)    
   [[https://user-images.githubusercontent.com/108613686/180645045-04395468-f6d8-4478-aaec-00e8ee31fc22.png|width=600px]]  
 
-- Example of LS
+- Example of LS  
   [[https://user-images.githubusercontent.com/108613686/180645250-fc2c0cf8-6978-4c2f-a173-93c9272825c6.png|width = 600px]]  
 
 - Matrix  
