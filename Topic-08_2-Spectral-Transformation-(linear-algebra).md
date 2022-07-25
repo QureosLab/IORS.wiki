@@ -50,6 +50,18 @@
   [[https://user-images.githubusercontent.com/108613686/180646022-aa026daf-c87d-4eeb-8de0-b1842eb0ccab.png|width = 600px]]  
   [[https://user-images.githubusercontent.com/108613686/180646048-828b1b4c-5646-4685-9d29-4f6da7c76c12.png|width = 600px]]  
 
+# Covariance matrix  
+- Variance  
+  [[https://user-images.githubusercontent.com/108613686/180675930-5e613ff1-9d1c-4d80-8678-05dc64ec20a2.png|width = 300px]]  
+
+- Covariance
+  [[https://user-images.githubusercontent.com/108613686/180676008-0cd45fc0-295d-4a93-a8eb-f81aaede8ef4.png|width = 300px]]  
+
+- For a mean-centered vectors  
+  [[https://user-images.githubusercontent.com/108613686/180676083-0abcb859-dd46-452a-ad52-613a1dd778c2.png|width = 300px]]  
+
+- Covariance matrix  
+  [[https://user-images.githubusercontent.com/108613686/180676121-e6c90cc5-26f5-43d5-8ad1-13da1ef33c87.png|width = 300px]]  
 
 
 
@@ -58,12 +70,4 @@
 
 
 
-
-
-
-
-# PCA
-
-
-# MNF  
 
