@@ -58,10 +58,10 @@
   [[https://user-images.githubusercontent.com/108613686/180676008-0cd45fc0-295d-4a93-a8eb-f81aaede8ef4.png|width = 300px]]  
 
 - For a mean-centered vectors  
-  [[https://user-images.githubusercontent.com/108613686/180676083-0abcb859-dd46-452a-ad52-613a1dd778c2.png|width = 300px]]  
+  [[https://user-images.githubusercontent.com/108613686/180676083-0abcb859-dd46-452a-ad52-613a1dd778c2.png|width = 150px]]  
 
 - Covariance matrix  
-  [[https://user-images.githubusercontent.com/108613686/180676121-e6c90cc5-26f5-43d5-8ad1-13da1ef33c87.png|width = 300px]]  
+  [[https://user-images.githubusercontent.com/108613686/180676121-e6c90cc5-26f5-43d5-8ad1-13da1ef33c87.png|width = 400px]]  
 
 
 
