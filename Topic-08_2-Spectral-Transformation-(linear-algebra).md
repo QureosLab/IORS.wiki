@@ -54,7 +54,7 @@
 - Variance  
   [[https://user-images.githubusercontent.com/108613686/180675930-5e613ff1-9d1c-4d80-8678-05dc64ec20a2.png|width = 300px]]  
 
-- Covariance
+- Covariance  
   [[https://user-images.githubusercontent.com/108613686/180676008-0cd45fc0-295d-4a93-a8eb-f81aaede8ef4.png|width = 300px]]  
 
 - For a mean-centered vectors  
