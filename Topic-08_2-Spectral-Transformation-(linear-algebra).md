@@ -52,18 +52,18 @@
 
 # Covariance matrix  
 - Variance  
-  [[https://user-images.githubusercontent.com/108613686/180675930-5e613ff1-9d1c-4d80-8678-05dc64ec20a2.png|width = 300px]]  
+  [[https://user-images.githubusercontent.com/108613686/180675930-5e613ff1-9d1c-4d80-8678-05dc64ec20a2.png|width = 350px]]  
 
 - Covariance  
-  [[https://user-images.githubusercontent.com/108613686/180676008-0cd45fc0-295d-4a93-a8eb-f81aaede8ef4.png|width = 300px]]  
+  [[https://user-images.githubusercontent.com/108613686/180676008-0cd45fc0-295d-4a93-a8eb-f81aaede8ef4.png|width = 350px]]  
 
 - For a mean-centered vectors  
-  [[https://user-images.githubusercontent.com/108613686/180676083-0abcb859-dd46-452a-ad52-613a1dd778c2.png|width = 180px]]  
+  [[https://user-images.githubusercontent.com/108613686/180676083-0abcb859-dd46-452a-ad52-613a1dd778c2.png|width = 220px]]  
 
 - Covariance matrix  
   [[https://user-images.githubusercontent.com/108613686/180676301-1d8f45a9-b5a7-4c86-8c0d-b2a051247ee0.png|width = 350px]]  
-  - Ina matrix form, 
-  [[https://user-images.githubusercontent.com/108613686/180676364-27796827-bf5a-4243-9537-428094ab4c6c.png|width = 300px]]  
+  - Ina matrix form,  
+  [[https://user-images.githubusercontent.com/108613686/180676364-27796827-bf5a-4243-9537-428094ab4c6c.png|width = 200px]]  
 
 
 
