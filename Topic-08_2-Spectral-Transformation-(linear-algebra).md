@@ -61,9 +61,9 @@
   [[https://user-images.githubusercontent.com/108613686/180676083-0abcb859-dd46-452a-ad52-613a1dd778c2.png|width = 220px]]  
 
 - Covariance matrix  
-  [[https://user-images.githubusercontent.com/108613686/180676301-1d8f45a9-b5a7-4c86-8c0d-b2a051247ee0.png|width = 350px]]  
-  - Ina matrix form,  
-  [[https://user-images.githubusercontent.com/108613686/180676364-27796827-bf5a-4243-9537-428094ab4c6c.png|width = 200px]]  
+  [[https://user-images.githubusercontent.com/108613686/180676301-1d8f45a9-b5a7-4c86-8c0d-b2a051247ee0.png|width = 380px]]  
+  - In a matrix form,  
+  [[https://user-images.githubusercontent.com/108613686/180676364-27796827-bf5a-4243-9537-428094ab4c6c.png|width = 240px]]  
 
 
 
