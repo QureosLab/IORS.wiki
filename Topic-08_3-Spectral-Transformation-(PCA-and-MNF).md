@@ -1,6 +1,6 @@
 # Data matrix  
-- The image matrix $`M~[l \times m \times d] `$  
-- Transformed into the data matrix $` D~[ (l \cdot m) \times d]`$   
+- The image matrix $`M~<l \times m \times d> `$  
+- Transformed into the data matrix $` D~< (l \cdot m) \times d>`$   
 - where $` n= l\cdot m `$  
 
 
@@ -11,6 +11,8 @@
 
 - Eigenvalue decomposition 
   - $`~~ C = V \Lambda V^{-1}  `$  
+    - $`V <d \times n> `$  
+    - $`\Lambda <n \times n> `$   
   - when $`C`$ is symmetric  
 
     $`~~ C = V \Lambda V^{T}  `$  
