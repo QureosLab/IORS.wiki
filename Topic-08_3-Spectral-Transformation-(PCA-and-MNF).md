@@ -11,8 +11,8 @@
 
 - Eigenvalue decomposition 
   - $`~~ C = V \Lambda V^{-1}  `$  
-    - $`V <d \times n> `$  
-    - $`\Lambda <n \times n> `$   
+    - $`C, V, \Lambda <d \times d> `$  
+ 
   - when $`C`$ is symmetric  
 
     $`~~ C = V \Lambda V^{T}  `$  
@@ -20,6 +20,10 @@
   - Assume a transformation $`e`$  
 
     $`~~ Y = Xe   `$  
+
+     - $` Y <n \times d>`$  
+     - $` X <n \times d>`$  
+     - $` e <d \times d>`$  
 
   - then  
     
