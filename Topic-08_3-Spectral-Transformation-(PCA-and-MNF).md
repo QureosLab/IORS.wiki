@@ -1,6 +1,6 @@
 # Data matrix  
-- The image matrix $`M~(m \times n \times p) `$  
-- Transformed into the data matrix $` D~( p \times m \cdot n)`$   
+- The image matrix $`M~[m \times n \times p] `$  
+- Transformed into the data matrix $` D~[ (m \cdot n) \times d]`$   
 
 
 # Principal Component Analysis  
