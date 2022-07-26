@@ -42,6 +42,9 @@
        - when $` S = V^{T}e `$  
 
 
+- Results  
+  [[https://user-images.githubusercontent.com/108613686/180953035-6443a109-e199-4b81-80bb-b5e8655d4f24.png|width = 450px]]  
+
 
 
 
