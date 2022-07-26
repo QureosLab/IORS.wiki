@@ -11,7 +11,7 @@
 
 - Eigenvalue decomposition  
 ```math
-~~ C = V \Gamma V  
+~~ C = V \Lambda V^{-1}  
 ```
 
 
