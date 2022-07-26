@@ -9,9 +9,12 @@
 - Calculating covariance matrix  
   [[https://user-images.githubusercontent.com/108613686/180944854-00af5996-ee12-4992-81bf-b4f520ce60f5.png|width = 450px]]  
 
-- Eigenvalue decomposition  
-$`~~ C = V \Lambda V^{-1}  `$  
-$`~~ V^{-1}CV = \Lambda  `$  
+- Eigenvalue decomposition 
+  - $`~~ C = V \Lambda V^{-1}  `$  
+  - when $`C`$ is symmetric  
+    $`~~ C = V \Lambda V^{T}  `$  
+
+
 
 
 
