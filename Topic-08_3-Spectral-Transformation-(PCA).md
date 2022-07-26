@@ -1,7 +1,7 @@
 # Data matrix  
 - The image matrix $`M~<l \times m \times d> `$  
 - Transformed into the data matrix $` D~< (l \cdot m) \times d>`$   
-- where $` n= l\cdot m `$  
+  - where $` n= l\cdot m `$  
 
 
 # Principal Component Analysis  
