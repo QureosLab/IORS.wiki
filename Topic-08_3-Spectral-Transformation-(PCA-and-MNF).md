@@ -12,7 +12,9 @@
 - Eigenvalue decomposition 
   - $`~~ C = V \Lambda V^{-1}  `$  
   - when $`C`$ is symmetric  
+
     $`~~ C = V \Lambda V^{T}  `$  
+
 
 
 
