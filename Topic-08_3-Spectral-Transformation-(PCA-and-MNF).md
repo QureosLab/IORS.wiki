@@ -23,9 +23,11 @@
     
     $` Cov(Y) = \frac{1}{n} Y^{T}Y    `$  
 
-    $`~~~~~~~~~~~= \frac{1}{n}  (Xe)^{T}Xe   `$  
+    $`~~~~~~~~~~~~~~~= \frac{1}{n}  (Xe)^{T}Xe   `$  
 
+    $`n \cdot Cov(Y) = e^{T}X^{T}X e   `$  
 
+ 
 
 
 
