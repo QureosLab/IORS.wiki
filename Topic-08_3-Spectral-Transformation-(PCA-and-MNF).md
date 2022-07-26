@@ -12,6 +12,7 @@
 - Eigenvalue decomposition  
 ```math
 ~~ C = V \Lambda V^{-1}  
+~~ V^{-1}CV = \Lambda  
 ```
 
 
