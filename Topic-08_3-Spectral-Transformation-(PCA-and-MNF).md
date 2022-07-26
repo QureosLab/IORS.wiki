@@ -17,7 +17,15 @@
 
   - Assume a transformation $`e`$  
 
-    $'~~ y = Xe   '$  
+    $`~~ Y = Xe   `$  
+
+  - then  
+    
+    $` Cov(Y) = \frac{1}{n} Y^{T}Y    `$  
+
+    $`~~~~~~~~~~~= \frac{1}{n}  (Xe)^{T}Xe   `$  
+
+
 
 
 
