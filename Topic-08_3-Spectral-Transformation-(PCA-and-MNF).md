@@ -15,6 +15,10 @@
 
     $`~~ C = V \Lambda V^{T}  `$  
 
+  - Assume a transformation $`e`$  
+
+    $'~~ y = Xe   '$  
+
 
 
 
