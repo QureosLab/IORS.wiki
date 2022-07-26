@@ -42,6 +42,8 @@
        - when $` S = V^{T}e `$  
        - $` VV^{T} = V^{T}V = I`$  
 
+   - if $`e`$ is eigenvector of X then covariance matrix of $`Y`$ becomes diagonal  
+
 - Results  
   [[https://user-images.githubusercontent.com/108613686/180953035-6443a109-e199-4b81-80bb-b5e8655d4f24.png|width = 550px]]  
 
