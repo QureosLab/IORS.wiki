@@ -1,3 +1,15 @@
+# Raster vs. Vector  
+- Raster  
+  - A format of digital data that is stored in a regular grid cells (e.g. images)  
+  - Great redundancy for sparse data  
+  - Easy for using with other data sets  
+- Vector  
+  - A representation of data by coordinates of each data point  
+  - Adventageous for sparse data  
+
+  [[https://user-images.githubusercontent.com/108613686/181007596-8c422f11-aaf7-4b3f-bcca-dbbf51dafb89.png|width = 600px]]  
+
+
 # Digital image terminologies  
 
   [[https://user-images.githubusercontent.com/108613686/179666651-cb114c6b-490a-4a41-81f6-d441b7cf4065.png|width = 550px]] 
