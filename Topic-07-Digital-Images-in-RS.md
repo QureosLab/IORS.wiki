@@ -7,7 +7,7 @@
   - A representation of data by coordinates of each data point  
   - Adventageous for sparse data  
 
-  [[https://user-images.githubusercontent.com/108613686/181007596-8c422f11-aaf7-4b3f-bcca-dbbf51dafb89.png|width = 600px]]  
+$`~~~~`$  [[https://user-images.githubusercontent.com/108613686/181007596-8c422f11-aaf7-4b3f-bcca-dbbf51dafb89.png|width = 450px]]  
 
 
 # Digital image terminologies  
