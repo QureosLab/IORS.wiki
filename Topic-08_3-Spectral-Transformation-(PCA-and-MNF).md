@@ -27,6 +27,8 @@
 
     $`n \cdot Cov(Y) = e^{T}X^{T}X e   `$  
 
+    $`~~~~~~~~~~~~~~~ = e^{T} V \Lambda V^{T} e  `$
+
  
 
 
