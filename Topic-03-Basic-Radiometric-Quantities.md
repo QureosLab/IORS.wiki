@@ -110,7 +110,7 @@ numerically equal to the square of the radius
 * Illuminance  
   - luminous flux per unit area    
   - unit : lux (lx) = lm/ m^2  
-  - $` 1 lx = 1 lm/m^2 = 1 cd\cdot sr/m^2 `$  
+  - $` 1~lx = 1~lm/m^2 = 1~cd\cdot sr/m^2 `$  
 
 * Conversion between the quantities  
   - 1 W (watt) = 683.0 lm (photopic) at 555 nm = 1700.0 lm (scotopic) at 507 nm  
