@@ -3,7 +3,9 @@
   * **Radiance** is defined as radiant energy in a given direction per unit time per 
 unit wavelength (or frequency) range per unit solid angle per unit area perpendicular to 
 the given direction.  
-    - 복사휘도(輝度) 빛날 휘 (ex: 輝煌燦爛(휘황찬란))    
+    - 복사휘도(輻射輝度)  
+        - 바퀴살 복(輻)  
+        - 빛날 휘 (ex: 輝煌燦爛(휘황찬란))    
 
 ```math
    dI_{\lambda} = \frac{dE_{\lambda}}{cos(\theta) \cdot d\Omega \cdot dt \cdot dA \cdot d\lambda}  
@@ -50,7 +52,7 @@ numerically equal to the square of the radius
 # Flux (irradiance)  
 
 * **Flux** is defined as radiant energy in a given direction per unit time per unit wavelength (or frequency) range per unit area perpendicular to the given direction  
-  - 복사조도  
+  - 복사조도(照度)  
 
 ```math
    dF_{\lambda} = \frac{dE_{\lambda}}{dt \cdot dA \cdot d\lambda}  
