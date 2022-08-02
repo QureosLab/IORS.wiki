@@ -6,6 +6,7 @@ the given direction.
     - 복사휘도(輻射輝度)  
         - 바퀴살 복(輻)  
         - 빛날 휘 (ex: 輝煌燦爛(휘황찬란))    
+        - 복사 = 방사 (放射), 놓을 방(放), 사방으로 나아가다  
 
 ```math
    dI_{\lambda} = \frac{dE_{\lambda}}{cos(\theta) \cdot d\Omega \cdot dt \cdot dA \cdot d\lambda}  
@@ -53,6 +54,7 @@ numerically equal to the square of the radius
 
 * **Flux** is defined as radiant energy in a given direction per unit time per unit wavelength (or frequency) range per unit area perpendicular to the given direction  
   - 복사조도(照度)  
+  - 비칠 조 (ex: 조명(照明), 대조(對照))  
 
 ```math
    dF_{\lambda} = \frac{dE_{\lambda}}{dt \cdot dA \cdot d\lambda}  
@@ -94,7 +96,32 @@ numerically equal to the square of the radius
    F_{PAR}^{down} = \int_{0.4 \mu m}^{0.7 \mu m} F_{\lambda}^{down} d\lambda     
 ```
 # Other Photometric Unit  
-* Lumens 
+* Luminous flux  
+  - the measure of the perceived power of light  
+  - luminous flux is adjusted to reflect the **varying sensitivity of the human eye** to different wavelengths of light  
+  - The SI unit of luminous flux is _**lumen(lm)**_  
+
+  [[https://user-images.githubusercontent.com/108613686/182489453-a4dfd0d9-b647-48a5-9ec7-ec52eb0570a0.png|width = 400px]]  
+
+* Lumimous intensity   
+  - a measure of the wavelength-weighted power emitted by a light source in a particular direction **per unit solid angle**   
+  - unit: candela (cd) (=lm/sr)  
+
+* Illuminance  
+  - luminous flux per unit area    
+  - unit : lux (lx) = lm/ m^2  
+  - $` 1 lx = 1 lm/m^2 = 1 cd\cdot sr/m^2 `$  
+
+* Conversion between the quantities  
+  - 1 W (watt) = 683.0 lm (photopic) at 555 nm = 1700.0 lm (scotopic) at 507 nm  
+  - 1 lm = 1.464 x 10-3 W at 555 nm = 1/(4π) candela (cd) (only if isotropic)  
+  - 1 lm sec-1 (lumen seconds-1) = 1.464 x 10-3 J at 555 nm   
+  - (Irradiance)  
+  - 1 W m-2 = 10-4 W cm-2 = 6.83 x 102 lux (lx) at 555 nm  
+  - 1 photon at 400 nm = 4.96 x 10-19 J  
+  - 1 W m-2 at 400 nm = 1 J m-2 sec-1 = 3.3 µmol m-2 s21 = 3.3 µEinsten m-2 sec-1  
+  - (Radiance)  
+  - 1 W m-2 sr-1 = 6.83 x 102 lm m-2 sr-1 at 555 nm = 683 cd cm-2 at 555 nm  
 
 
 # The Beer-Bouguer-Lambert law  
