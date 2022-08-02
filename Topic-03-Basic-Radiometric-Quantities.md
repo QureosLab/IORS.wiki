@@ -3,7 +3,7 @@
   * **Radiance** is defined as radiant energy in a given direction per unit time per 
 unit wavelength (or frequency) range per unit solid angle per unit area perpendicular to 
 the given direction.  
-    - 복사휘도  
+    - 복사휘도(輝度) 빛날 휘 (ex: 輝煌燦爛(휘황찬란))    
 
 ```math
    dI_{\lambda} = \frac{dE_{\lambda}}{cos(\theta) \cdot d\Omega \cdot dt \cdot dA \cdot d\lambda}  
@@ -91,6 +91,9 @@ numerically equal to the square of the radius
 ```math
    F_{PAR}^{down} = \int_{0.4 \mu m}^{0.7 \mu m} F_{\lambda}^{down} d\lambda     
 ```
+# Other Photometric Unit  
+* Lumens 
+
 
 # The Beer-Bouguer-Lambert law  
 
