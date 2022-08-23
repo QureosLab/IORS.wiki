@@ -66,6 +66,10 @@
   [STAR Organization](https://www.star.nesdis.noaa.gov/star/star_orgchart.php)  
 
 
+* KIOST (Korea Institute of Ocean Science and Technology)  
+ - My first ship campaign  
+  [[https://user-images.githubusercontent.com/108613686/186069341-00e886f7-716b-438f-8f01-89fe4618a2fb.png|width = 400px]]  [[https://user-images.githubusercontent.com/108613686/186069573-c2f82dd6-56a2-4662-8142-959f5abb474e.png|width = 400px]]  
+
 
 * KORUS-OC 2016 with NASA/Goddard Space Flight Center, Maryland     
    [[https://user-images.githubusercontent.com/108613686/178199094-6bb4d6af-4ba6-4933-b9d5-ae9c0e0e66bd.jpg |width=700px]]  
