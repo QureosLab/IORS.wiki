@@ -67,9 +67,6 @@
 
 
 * KIOST (Korea Institute of Ocean Science and Technology)  
- - My first ship campaign  
-   [[https://user-images.githubusercontent.com/108613686/186069666-1233fa22-f53e-4c07-a99a-c352efbf701c.png|width = 400px]] [[https://user-images.githubusercontent.com/108613686/186069767-511889cc-80e0-4916-9ee3-a96e8bfdf1a0.png|width = 400px]]  
-
 
 * KORUS-OC 2016 with NASA/Goddard Space Flight Center, Maryland     
    [[https://user-images.githubusercontent.com/108613686/178199094-6bb4d6af-4ba6-4933-b9d5-ae9c0e0e66bd.jpg |width=700px]]  
