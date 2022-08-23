@@ -41,6 +41,15 @@
   - Machine Learning  
   - Land Cover Classification  
 
+* Field Campaign in Virginia Coast with NRL (Naval Research Laborotary, US)  
+  [[https://user-images.githubusercontent.com/108613686/186068081-255232d3-9e28-45c2-b3a0-5efd41d27a7c.png|width = 600px]]  
+  [[https://user-images.githubusercontent.com/108613686/186068185-3c5bce49-f517-4d3d-a547-ed8dc3d7f68e.png|width = 600px]]  
+  [[https://user-images.githubusercontent.com/108613686/186068356-2fff876f-9ee1-4d4a-9d61-e7311198c484.png|width = 600px]]  
+  [[https://user-images.githubusercontent.com/108613686/186068463-e7d367ff-b884-4be4-a22d-cd49442d1268.png|width = 600px]]  
+  [[https://user-images.githubusercontent.com/108613686/186068535-5a0292e8-30bc-4fc6-a141-737b464cfa52.png|width = 600px]]  
+
+
+
 * University of Maryland, College Park, MD  
    [[http://res.cloudinary.com/simpleview/image/upload/v1556568108/clients/princegeorgesmd/PGCVB0917_UMD_Aerial_2__4412b5cb-6ac9-417c-8a67-dee5e9c963ab.jpg |width=700px]]  
 
