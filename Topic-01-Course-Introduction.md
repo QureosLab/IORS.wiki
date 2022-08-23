@@ -67,7 +67,7 @@
 
 
 
-* KORUS-OC, 2016   
+* KORUS-OC 2016 with NASA/Goddard Space Flight Center, Maryland     
    [[https://user-images.githubusercontent.com/108613686/178199094-6bb4d6af-4ba6-4933-b9d5-ae9c0e0e66bd.jpg |width=700px]]  
 
 
