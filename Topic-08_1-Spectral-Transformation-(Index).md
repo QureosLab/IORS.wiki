@@ -1,7 +1,8 @@
 # Feature extraction in digital image   
 - Spectral vs. Spatial  
 - Spectral feature extraction  
-  - For an image matrix of dimension $`m \times n \times p`$, spectral feature extraction reduces the data set into $`m \times n \times k`$  (k < p)  
+  - For an image matrix of dimension $`m \times n \times p`$, 
+spectral feature extraction reduces the data set into $`m \times n \times k`$  (k < p)  
   - So, this is a type of _**dimension reduction**_  
   - Why dimension reduction?  
      - Original dimensionality is too high for the information content (e.g. hyperspectral data)  
