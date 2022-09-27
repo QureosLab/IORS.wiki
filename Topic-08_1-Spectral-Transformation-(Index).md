@@ -26,7 +26,8 @@ spectral feature extraction reduces the data set into $`m \times n \times k`$  (
 
 # Various Indices  
 - Normalized Vegetation Difference Index (NDVI) 
-  - The original data ($`m \times n \times p`$) reduces to $`m \times n \times 1`$  
+  - The original data ($`m \times n \times p`$) 
+reduces to $`m \times n \times 1`$  
   - When $`\rho_{NIR}`$ and $`\rho_{Red}`$ means the reflectance in near-infrared and red spectral region,   
 ```math
  NDVI = \frac{\rho_{NIR} - \rho_{Red}}{\rho_{NIR} + \rho_{Red}}
