@@ -1,4 +1,4 @@
-# Why do atmospheric correction?
+## Why do atmospheric correction?
 1. Relating measurements to surface properties
    - Atmosphere interference (primarily ozone and water vapor)
 2. Visual interpretation impacted
@@ -14,4 +14,8 @@
 ## Cirrus Clouds over Mojave Desert
 ![image](https://github.com/QureosLab/IORS/assets/108613686/defd30f3-b70e-4e4d-85b2-0ca8387a17e3)
 
+## Downward radiance by altitudes
+![image](https://github.com/QureosLab/IORS/assets/108613686/3f2c1179-19c2-4451-bf46-9a5c8eba7626)
 
+## Absorption by water vapor
+![image](https://github.com/QureosLab/IORS/assets/108613686/ea3d3c01-006c-485a-b06d-766b777ec2a7)
