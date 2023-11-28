@@ -11,5 +11,7 @@
 5. However, some applications do not require it
    - Example: Single image classification
 
+- Cirrus Clouds over Mojave Desert
 ![image](https://github.com/QureosLab/IORS/assets/108613686/defd30f3-b70e-4e4d-85b2-0ca8387a17e3)
+
 
