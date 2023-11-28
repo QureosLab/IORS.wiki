@@ -1,6 +1,6 @@
 # Why do atmospheric correction?
- ## Relating measurements to surface properties
-Atmosphere interference (primarily ozone and water vapor)
+ -- Relating measurements to surface properties
+  --- Atmosphere interference (primarily ozone and water vapor)
 Visual interpretation impacted
 Scattering increases inversely to wavelength
 Band ratios (commonly used for simple analyses) produce biased results due to wavelength (i.e. band specific) dependent scattering (both for DN and radiance data)
