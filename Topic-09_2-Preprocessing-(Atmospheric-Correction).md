@@ -10,3 +10,6 @@
    - Multitemporal and modeling studies can confound atmospheric variation with surface changes
 5. However, some applications do not require it
    - Example: Single image classification
+
+![image](https://github.com/QureosLab/IORS/assets/108613686/defd30f3-b70e-4e4d-85b2-0ca8387a17e3)
+
