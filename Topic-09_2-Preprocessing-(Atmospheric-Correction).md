@@ -19,3 +19,21 @@
 
 ## Absorption by water vapor
 ![image](https://github.com/QureosLab/IORS/assets/108613686/ea3d3c01-006c-485a-b06d-766b777ec2a7)
+(Barducci et al., 2004)
+
+![image](https://github.com/QureosLab/IORS/assets/108613686/91aaba15-7cd2-495d-a9d8-43f8f74ca144)
+
+![image](https://github.com/QureosLab/IORS/assets/108613686/a7ec343a-7d3e-4478-8c33-88b7452a62d7)
+
+## Anatomy of sensed radiance
+![image](https://github.com/QureosLab/IORS/assets/108613686/2b7b1425-23dc-4d17-80d8-cfccbaba5094)
+
+## Solar irradiance
+- Solar irradiance at Earth’s surface
+  - Assuming diffuse surface, energy at a given wavelength scattered in cones of solid angle 𝐸_𝜆  W/(m^2∙sr)
+  - For solar zenith angle 𝜃_𝑡:𝐸_𝜆 cos⁡𝜃_𝑡
+  - Over range of wavelengths 𝐸_𝜆 cos⁡𝜃_𝑡 (∆𝜆)
+  - Fraction reflected from a Lambertian surface 𝑅_𝑠
+  - Available scattered radiance of a pixel, 𝐿_𝑟:
+      - 𝐿_𝑟=𝐸_𝜆  cos⁡〖𝜃_𝑡 (∆𝜆)〗 𝑅_𝑠/𝜋 (assuming that it can scatter over the hemisphere)
+
