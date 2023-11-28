@@ -1,3 +1,25 @@
+## Radiometric calibration
+- Activity that convert DN to radiance
+- Usually done in a lab environment prior to the launch (or flight)
+- It takes a linear form of
+   L = a(DN - b)
+- where a is gain and b is the offset (or dark current) 
+- But for a satellite sensor, the prelaunch calibration coefficients often do not hold in space
+
+## On-board calibration
+- Radiometric calibration conducted in satellite payload after launch
+- The targets are various : solar radiation, moon, deep space
+- It requires a significant part for onboard calibration
+
+## Vicarious calibration
+- A calibration activity that uses pseudo-reference or reference in a distance
+- Pseudo invariant calibration sites (PICS)
+- Calibration sites (observation towers, RadCalNet, CEOS cal/val sites etc.)
+- Absolute vs. Relative?
+- Involves radiative transfer simulation
+
+
+
 ## Why do atmospheric correction?
 1. Relating measurements to surface properties
    - Atmosphere interference (primarily ozone and water vapor)
@@ -39,5 +61,12 @@
 - Now assume a non-ideal atmosphere
   - $` L_t = R_s T_{u}(\theta_v) (E_o T_d(\theta_o) cos(\theta_o) + E_d)/\pi  + L_p `$
 
+## Various AC softwares
+  - ATREM (ATmospheric REMoval)
+  - ATCOR (Atmospheric & Topographic CORrection)
+  - ACORN (Atomspheric CORrection Now)
+  - FLAASH (Fast Line-of-sight Atmospheric Analysis of Spectral Hypercubes): Based on MODTRAN
+  - HATCH (High accuracy ATmospheric Correction for Hyperspectral data)
+  - QUAC (Quick Atmospheric Correction)
 
 
