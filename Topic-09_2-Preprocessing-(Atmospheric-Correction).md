@@ -31,10 +31,13 @@
 ## Solar irradiance
 - Solar irradiance at Earth’s surface
   - Assuming diffuse surface, energy at a given wavelength scattered in hemisphere $`E_{\lambda}'$ (unit:  $`W/(m^2 \cdot sr)`$)
-  - For solar zenith angle $`\theta`$ : $`E_{\lambda} cos(\theta)`$ 
+  - For solar zenith angle $`\theta_o`$ : $`E_{\lambda} cos(\theta_o)`$ 
   - Over a range of wavelengths 
   - Fraction reflected from a Lambertian surface : $`R_s`$
   - Available scattered radiance of a pixel, $`L_r`$:
-      - $`L_r = E_{\lambda} cos(\theta) R_s / \pi
+      - $`L_r = E_{\lambda} cos(\theta_o) R_s / \pi `$
+- Now assume a non-ideal atmosphere
+  - $` L_t = R_s T_{u}(\theta_v) (E_o T_d(\theta_o) cos(\theta_o) + E_d)/\pi  + L_p `$
+
 
 
