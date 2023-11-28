@@ -3,7 +3,7 @@
 - Usually done in a lab environment prior to the launch (or flight)
 - It takes a linear form of
    L = a(DN - b)
-- where a is gain and b is the offset (or dark current) 
+   - where a is gain and b is the offset (or dark current) 
 - But for a satellite sensor, the prelaunch calibration coefficients often do not hold in space
 
 ## On-board calibration
