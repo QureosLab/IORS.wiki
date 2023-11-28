@@ -52,7 +52,7 @@
 
 ## Solar irradiance
 - Solar irradiance at Earth’s surface
-  - Assuming diffuse surface, energy at a given wavelength scattered in hemisphere $`E_{\lambda}'$ (unit:  $`W/(m^2 \cdot sr)`$)
+  - Assuming diffuse surface, energy at a given wavelength scattered in hemisphere $`E_{\lambda}`$ (unit:  $`W/(m^2 \cdot sr)`$)
   - For solar zenith angle $`\theta_o`$ : $`E_{\lambda} cos(\theta_o)`$ 
   - Over a range of wavelengths 
   - Fraction reflected from a Lambertian surface : $`R_s`$
