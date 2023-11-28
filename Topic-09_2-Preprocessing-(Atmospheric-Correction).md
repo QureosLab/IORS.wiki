@@ -30,10 +30,11 @@
 
 ## Solar irradiance
 - Solar irradiance at Earth’s surface
-  - Assuming diffuse surface, energy at a given wavelength scattered in cones of solid angle $`E_{\lambda}  W/(m^2 \cdot sr)`$
-  - For solar zenith angle 𝜃_𝑡:𝐸_𝜆 cos⁡𝜃_𝑡
-  - Over range of wavelengths 𝐸_𝜆 cos⁡𝜃_𝑡 (∆𝜆)
-  - Fraction reflected from a Lambertian surface 𝑅_𝑠
-  - Available scattered radiance of a pixel, 𝐿_𝑟:
-      - 𝐿_𝑟=𝐸_𝜆  cos⁡〖𝜃_𝑡 (∆𝜆)〗 𝑅_𝑠/𝜋 (assuming that it can scatter over the hemisphere)
+  - Assuming diffuse surface, energy at a given wavelength scattered in hemisphere $`E_{\lambda}'$ (unit:  $`W/(m^2 \cdot sr)`$)
+  - For solar zenith angle $`\theta`$ : $`E_{\lambda} cos(\theta)`$ 
+  - Over a range of wavelengths 
+  - Fraction reflected from a Lambertian surface : $`R_s`$
+  - Available scattered radiance of a pixel, $`L_r`$:
+      - $`L_r = E_{\lambda} cos(\theta) R_s / \pi
+
 
